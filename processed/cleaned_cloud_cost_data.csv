@@ -1,0 +1,1297 @@
+date,cloud_provider,service,department,region,usage_quantity,usage_unit,unit_rate,cost,customer_count,transactions,environment,resource_id
+2026-07-01,AWS,Lambda,Operations,us-east-1,34.15,million_requests,0.23714,8.1,3838,132536,Production,RES-00001
+2026-07-01,AWS,Lambda,Finance,eu-west-1,22.61,million_requests,0.24066,1.63,2368,103632,Testing,RES-00002
+2026-07-01,AWS,RDS,Marketing,central-india,484.27,hours,0.20465,47.57,987,129687,Development,RES-00003
+2026-07-01,GCP,Cloud Storage,Operations,ap-south-1,4253.82,GB-month,0.01961,83.42,4202,103823,Production,RES-00004
+2026-07-01,Azure,Virtual Machines,Sales,us-west-2,317.09,hours,0.14029,44.49,5053,145674,Production,RES-00005
+2026-07-01,AWS,EC2,Finance,us-west-2,359.78,hours,0.13158,47.34,1721,117800,Production,RES-00006
+2026-07-02,AWS,Lambda,Sales,central-india,10.23,million_requests,0.23264,2.38,3565,35478,Production,RES-00007
+2026-07-02,AWS,CloudFront,Sales,us-east-1,3540.57,GB,0.09205,325.92,3200,89097,Production,RES-00008
+2026-07-02,Azure,Virtual Machines,Engineering,us-east-1,381.5,hours,0.14377,54.85,1056,140519,Production,RES-00009
+2026-07-02,Azure,Azure SQL,Marketing,eu-west-1,99.72,hours,0.17884,17.83,5122,48050,Production,RES-00010
+2026-07-02,AWS,CloudFront,Engineering,central-india,1442.85,GB,0.08129,117.29,2654,123201,Production,RES-00011
+2026-07-02,Azure,Azure SQL,Sales,ap-south-1,600.97,hours,0.16621,99.89,2204,15815,Production,RES-00012
+2026-07-02,AWS,Lambda,Finance,ap-south-1,17.64,million_requests,0.20231,3.57,2937,128981,Production,RES-00013
+2026-07-02,AWS,EC2,Engineering,us-west-2,311.56,hours,0.10833,33.75,2241,31824,Production,RES-00014
+2026-07-03,GCP,Networking,Sales,eu-west-1,3904.82,GB,0.08531,99.94,1896,144553,Testing,RES-00015
+2026-07-03,AWS,RDS,Engineering,eu-west-1,209.51,hours,0.18231,38.2,4761,147855,Production,RES-00016
+2026-07-03,AWS,RDS,Operations,us-east-1,356.54,hours,0.19819,33.92,4113,35557,Development,RES-00017
+2026-07-03,Azure,Azure SQL,Engineering,ap-south-1,396.15,hours,0.17384,68.87,2571,122980,Production,RES-00018
+2026-07-03,AWS,EC2,Marketing,ap-south-1,451.88,hours,0.11642,15.78,1467,114891,Testing,RES-00019
+2026-07-03,AWS,RDS,Operations,eu-west-1,132.95,hours,0.19124,12.2,2870,124748,Development,RES-00020
+2026-07-03,GCP,Cloud SQL,Marketing,eu-west-1,292.2,hours,0.17261,50.44,2830,154762,Production,RES-00021
+2026-07-04,AWS,S3,Operations,central-india,5030.92,GB-month,0.02271,114.23,3696,124936,Production,RES-00022
+2026-07-04,AWS,S3,Sales,ap-south-1,1058.89,GB-month,0.02795,14.21,5088,50675,Development,RES-00023
+2026-07-04,AWS,EC2,Engineering,eu-west-1,597.28,hours,0.11549,33.11,1612,172087,Development,RES-00024
+2026-07-04,AWS,Lambda,Engineering,eu-west-1,5.93,million_requests,0.19617,0.35,2044,85096,Testing,RES-00025
+2026-07-04,GCP,Compute Engine,Sales,central-india,651.81,hours,0.13194,41.28,2812,65076,Development,RES-00026
+2026-07-04,GCP,Cloud Storage,Engineering,ap-south-1,6746.43,GB-month,0.02086,140.74,723,169384,Production,RES-00027
+2026-07-04,AWS,EC2,Operations,us-east-1,194.73,hours,0.1243,24.21,3939,158926,Production,RES-00028
+2026-07-05,AWS,EC2,Sales,us-west-2,172.09,hours,0.10603,18.25,5073,41278,Production,RES-00029
+2026-07-05,AWS,S3,Sales,central-india,6278.94,GB-month,0.02578,161.85,1248,82062,Production,RES-00030
+2026-07-05,GCP,Compute Engine,Sales,us-east-1,159.2,hours,0.14575,23.2,4025,25586,Production,RES-00031
+2026-07-05,AWS,S3,Finance,eu-west-1,2649.37,GB-month,0.02801,22.26,3682,95859,Testing,RES-00032
+2026-07-05,Azure,Virtual Machines,Marketing,central-india,348.23,hours,0.15837,55.15,1176,39883,Production,RES-00033
+2026-07-05,GCP,Cloud SQL,Sales,eu-west-1,91.42,hours,0.15442,6.78,2803,60372,Development,RES-00034
+2026-07-06,GCP,Cloud SQL,Marketing,us-west-2,635.35,hours,0.17626,111.99,2004,81312,Production,RES-00035
+2026-07-06,AWS,CloudFront,Marketing,eu-west-1,2296.79,GB,0.08028,88.5,1909,51759,Development,RES-00036
+2026-07-06,Azure,Bandwidth,Engineering,central-india,2992.45,GB,0.06885,206.03,1565,150543,Production,RES-00037
+2026-07-06,AWS,CloudFront,Operations,us-east-1,1459.36,GB,0.07819,114.11,2750,31402,Production,RES-00038
+2026-07-06,AWS,Lambda,Engineering,us-east-1,20.77,million_requests,0.23254,4.83,4313,78129,Production,RES-00039
+2026-07-06,AWS,CloudFront,Operations,eu-west-1,265.2,GB,0.07881,10.03,4701,51773,Development,RES-00040
+2026-07-06,AWS,Lambda,Finance,eu-west-1,13.2,million_requests,0.22356,2.95,4720,29080,Production,RES-00041
+2026-07-06,GCP,Compute Engine,Operations,us-east-1,619.89,hours,0.14491,89.83,1779,176567,Production,RES-00042
+2026-07-06,GCP,Cloud SQL,Marketing,ap-south-1,166.11,hours,0.17329,13.82,2153,98389,Development,RES-00043
+2026-07-07,Azure,Bandwidth,Finance,ap-south-1,741.85,GB,0.07532,55.88,3578,39740,Production,RES-00044
+2026-07-07,AWS,RDS,Engineering,eu-west-1,322.86,hours,0.20108,64.92,2348,51554,Production,RES-00045
+2026-07-07,GCP,Cloud Storage,Operations,central-india,4865.37,GB-month,0.02421,117.81,2864,94194,Production,RES-00046
+2026-07-07,GCP,Cloud Functions,Marketing,ap-south-1,25.77,million_requests,0.19585,5.05,3548,112370,Production,RES-00047
+2026-07-07,GCP,Cloud Functions,Engineering,central-india,25.45,million_requests,0.18941,4.82,3464,99902,Production,RES-00048
+2026-07-07,AWS,CloudFront,Operations,us-east-1,3923.99,GB,0.09237,362.47,4303,168470,Production,RES-00049
+2026-07-07,AWS,CloudFront,Marketing,us-east-1,897.89,GB,0.08729,78.37,1127,13319,Production,RES-00050
+2026-07-07,Azure,Azure SQL,Marketing,ap-south-1,394.98,hours,0.18646,35.35,4137,35374,Development,RES-00051
+2026-07-07,AWS,CloudFront,Engineering,ap-south-1,2122.11,GB,0.09191,195.05,1094,46988,Production,RES-00052
+2026-07-08,AWS,Lambda,Sales,central-india,12.87,million_requests,0.21159,2.72,2108,38478,Production,RES-00053
+2026-07-08,AWS,EC2,Finance,central-india,547.0,hours,0.12285,67.2,4970,169271,Production,RES-00054
+2026-07-08,GCP,Cloud Functions,Engineering,eu-west-1,25.18,million_requests,0.23674,1.79,2607,31904,Testing,RES-00055
+2026-07-08,GCP,Networking,Engineering,ap-south-1,3446.18,GB,0.07066,243.49,1130,88325,Production,RES-00056
+2026-07-08,GCP,Cloud SQL,Finance,us-west-2,273.23,hours,0.1902,51.97,4022,143257,Production,RES-00057
+2026-07-08,AWS,S3,Operations,central-india,7548.38,GB-month,0.02269,171.29,3695,179849,Production,RES-00058
+2026-07-08,Azure,Virtual Machines,Engineering,ap-south-1,98.56,hours,0.13197,6.24,2739,36027,Development,RES-00059
+2026-07-08,GCP,Networking,Operations,us-east-1,229.01,GB,0.07051,16.15,1403,20678,Production,RES-00060
+2026-07-09,GCP,Cloud Functions,Engineering,us-west-2,28.07,million_requests,0.23546,6.61,4522,32198,Production,RES-00061
+2026-07-09,Azure,Functions,Operations,eu-west-1,4.55,million_requests,0.20224,0.92,880,102692,Production,RES-00062
+2026-07-09,Azure,Functions,Operations,eu-west-1,6.92,million_requests,0.19008,0.63,1398,28796,Development,RES-00063
+2026-07-09,GCP,Cloud Functions,Marketing,eu-west-1,1.67,million_requests,0.23307,0.39,945,89100,Production,RES-00064
+2026-07-09,AWS,Lambda,Engineering,ap-south-1,16.16,million_requests,0.23845,1.16,1525,54752,Testing,RES-00065
+2026-07-09,Azure,Functions,Engineering,us-west-2,20.31,million_requests,0.21239,4.31,4957,55258,Production,RES-00066
+2026-07-09,GCP,Cloud Functions,Engineering,eu-west-1,16.7,million_requests,0.19131,3.2,2987,175532,Production,RES-00067
+2026-07-09,AWS,EC2,Engineering,ap-south-1,486.16,hours,0.11845,57.59,2625,37778,Production,RES-00068
+2026-07-09,AWS,RDS,Marketing,ap-south-1,347.78,hours,0.19062,66.29,2126,36851,Production,RES-00069
+2026-07-10,Azure,Blob Storage,Sales,eu-west-1,5906.65,GB-month,0.02213,130.72,1808,144288,Production,RES-00070
+2026-07-10,Azure,Virtual Machines,Marketing,eu-west-1,408.15,hours,0.15002,61.23,3212,160915,Production,RES-00071
+2026-07-10,GCP,Networking,Marketing,eu-west-1,1606.53,GB,0.08782,67.72,2427,95015,Development,RES-00072
+2026-07-10,AWS,EC2,Operations,us-east-1,259.59,hours,0.11602,30.12,2894,41063,Production,RES-00073
+2026-07-10,AWS,EC2,Engineering,ap-south-1,628.19,hours,0.11721,35.34,3891,37806,Development,RES-00074
+2026-07-10,Azure,Functions,Engineering,us-east-1,34.84,million_requests,0.21615,2.26,2610,64241,Testing,RES-00075
+2026-07-11,Azure,Functions,Finance,central-india,7.48,million_requests,0.2033,1.52,3583,90410,Production,RES-00076
+2026-07-11,AWS,EC2,Operations,central-india,617.0,hours,0.1365,84.22,5151,121359,Production,RES-00077
+2026-07-11,AWS,EC2,Finance,us-west-2,357.62,hours,0.12024,20.64,1060,166380,Development,RES-00078
+2026-07-11,AWS,EC2,Operations,central-india,266.92,hours,0.12089,32.27,900,179262,Production,RES-00079
+2026-07-11,Azure,Azure SQL,Engineering,us-west-2,488.06,hours,0.18878,44.23,1796,80343,Development,RES-00080
+2026-07-11,GCP,Cloud Functions,Engineering,ap-south-1,11.98,million_requests,0.23091,2.77,2349,67625,Production,RES-00081
+2026-07-11,GCP,Cloud SQL,Operations,us-west-2,455.76,hours,0.18718,25.59,2971,76548,Testing,RES-00082
+2026-07-11,Azure,Blob Storage,Marketing,eu-west-1,8264.31,GB-month,0.02401,198.45,1172,77772,Production,RES-00083
+2026-07-11,AWS,EC2,Engineering,us-west-2,366.85,hours,0.1152,12.68,811,35924,Testing,RES-00084
+2026-07-12,AWS,RDS,Sales,us-west-2,708.36,hours,0.19785,140.15,4655,92220,Production,RES-00085
+2026-07-12,GCP,Cloud Functions,Sales,central-india,27.41,million_requests,0.23213,1.91,1033,31169,Testing,RES-00086
+2026-07-12,Azure,Bandwidth,Marketing,eu-west-1,4850.58,GB,0.0852,413.27,1393,60422,Production,RES-00087
+2026-07-12,Azure,Bandwidth,Engineering,ap-south-1,252.69,GB,0.08116,20.51,5034,94269,Production,RES-00088
+2026-07-12,GCP,Networking,Operations,eu-west-1,3978.73,GB,0.07216,287.12,1698,105317,Production,RES-00089
+2026-07-12,GCP,Cloud Storage,Operations,central-india,3417.05,GB-month,0.01964,67.11,2360,30359,Production,RES-00090
+2026-07-12,Azure,Functions,Sales,ap-south-1,25.93,million_requests,0.21765,2.71,2418,20225,Development,RES-00091
+2026-07-12,AWS,EC2,Operations,ap-south-1,409.36,hours,0.12673,51.88,3087,16974,Production,RES-00092
+2026-07-13,GCP,Cloud SQL,Sales,us-west-2,302.74,hours,0.18732,27.22,1769,163625,Development,RES-00093
+2026-07-13,Azure,Blob Storage,Finance,us-east-1,1769.58,GB-month,0.02075,17.62,1936,125402,Development,RES-00094
+2026-07-13,Azure,Blob Storage,Sales,eu-west-1,3730.68,GB-month,0.02106,78.56,5194,32049,Production,RES-00095
+2026-07-13,GCP,Cloud SQL,Sales,ap-south-1,665.79,hours,0.17156,114.23,3378,69803,Production,RES-00096
+2026-07-13,AWS,EC2,Engineering,us-west-2,370.1,hours,0.1254,46.41,1608,159960,Production,RES-00097
+2026-07-13,AWS,S3,Operations,central-india,2632.41,GB-month,0.02783,73.26,4083,76902,Production,RES-00098
+2026-07-13,AWS,S3,Operations,us-west-2,5357.63,GB-month,0.02625,67.5,3082,16201,Development,RES-00099
+2026-07-13,AWS,S3,Engineering,us-east-1,2620.9,GB-month,0.02565,32.27,1399,54101,Development,RES-00100
+2026-07-13,GCP,Cloud Functions,Finance,central-india,23.68,million_requests,0.22928,1.63,2843,124827,Testing,RES-00101
+2026-07-14,GCP,Cloud SQL,Marketing,us-east-1,497.87,hours,0.19183,95.5,4207,98138,Production,RES-00102
+2026-07-14,AWS,EC2,Operations,us-east-1,106.29,hours,0.11328,12.04,3274,23009,Production,RES-00103
+2026-07-14,Azure,Blob Storage,Engineering,eu-west-1,1093.24,GB-month,0.02254,24.64,4198,22168,Production,RES-00104
+2026-07-14,Azure,Azure SQL,Engineering,us-west-2,346.63,hours,0.15848,54.93,2004,30827,Production,RES-00105
+2026-07-14,GCP,Compute Engine,Marketing,us-east-1,293.18,hours,0.12898,37.81,3180,143137,Production,RES-00106
+2026-07-14,GCP,Cloud SQL,Engineering,us-west-2,387.11,hours,0.1798,69.6,2200,50346,Production,RES-00107
+2026-07-14,AWS,S3,Engineering,central-india,6432.87,GB-month,0.02298,147.81,3416,19958,Production,RES-00108
+2026-07-14,AWS,EC2,Engineering,central-india,100.02,hours,0.10905,10.91,3878,116185,Production,RES-00109
+2026-07-14,AWS,EC2,Marketing,eu-west-1,83.03,hours,0.13223,5.27,3099,116012,Development,RES-00110
+2026-07-15,GCP,Compute Engine,Operations,us-west-2,370.85,hours,0.1348,15.0,1844,164784,Testing,RES-00111
+2026-07-15,AWS,CloudFront,Sales,us-east-1,3023.63,GB,0.07958,115.5,2132,98587,Development,RES-00112
+2026-07-15,AWS,RDS,Engineering,central-india,92.18,hours,0.17538,16.17,834,122738,Production,RES-00113
+2026-07-15,Azure,Functions,Sales,central-india,20.87,million_requests,0.18255,1.83,2127,142437,Development,RES-00114
+2026-07-15,Azure,Virtual Machines,Engineering,ap-south-1,82.56,hours,0.1238,3.07,2982,104964,Testing,RES-00115
+2026-07-15,Azure,Bandwidth,Engineering,eu-west-1,2704.19,GB,0.07812,101.41,4737,42635,Development,RES-00116
+2026-07-15,AWS,S3,Marketing,us-east-1,7542.58,GB-month,0.02212,166.83,2026,20721,Production,RES-00117
+2026-07-16,AWS,CloudFront,Engineering,central-india,2790.03,GB,0.08356,233.12,4082,125840,Production,RES-00118
+2026-07-16,Azure,Functions,Sales,eu-west-1,14.79,million_requests,0.20276,0.9,4941,14094,Testing,RES-00119
+2026-07-16,GCP,Cloud Storage,Finance,eu-west-1,8017.94,GB-month,0.02162,173.34,1420,126673,Production,RES-00120
+2026-07-16,AWS,S3,Engineering,central-india,7744.95,GB-month,0.02793,216.33,1796,47640,Production,RES-00121
+2026-07-16,Azure,Bandwidth,Operations,ap-south-1,2609.25,GB,0.08046,209.95,3637,134830,Production,RES-00122
+2026-07-16,GCP,Networking,Engineering,eu-west-1,4334.58,GB,0.087,113.13,2962,28776,Testing,RES-00123
+2026-07-16,AWS,RDS,Engineering,ap-south-1,321.37,hours,0.20273,19.55,4890,161111,Testing,RES-00124
+2026-07-16,AWS,Lambda,Marketing,us-west-2,14.44,million_requests,0.22802,3.29,3291,169144,Production,RES-00125
+2026-07-17,AWS,RDS,Engineering,us-west-2,184.24,hours,0.20102,37.03,2473,19856,Production,RES-00126
+2026-07-17,GCP,Cloud Storage,Engineering,us-east-1,7941.22,GB-month,0.02095,79.86,1145,92312,Development,RES-00127
+2026-07-17,AWS,S3,Marketing,us-east-1,502.04,GB-month,0.02513,12.62,2807,27093,Production,RES-00128
+2026-07-17,Azure,Bandwidth,Finance,central-india,1509.13,GB,0.08091,122.11,1198,62673,Production,RES-00129
+2026-07-17,GCP,Networking,Operations,ap-south-1,405.52,GB,0.07327,8.91,5120,170134,Testing,RES-00130
+2026-07-17,Azure,Blob Storage,Engineering,central-india,4927.04,GB-month,0.02123,104.59,4506,25744,Production,RES-00131
+2026-07-17,AWS,S3,Operations,us-west-2,2734.69,GB-month,0.02441,32.05,3329,152314,Development,RES-00132
+2026-07-17,GCP,Cloud SQL,Sales,us-east-1,157.22,hours,0.18921,8.92,1630,134091,Testing,RES-00133
+2026-07-18,AWS,EC2,Engineering,central-india,367.91,hours,0.11325,41.67,4655,131321,Production,RES-00134
+2026-07-18,GCP,Cloud SQL,Engineering,central-india,238.98,hours,0.16042,38.34,2032,39090,Production,RES-00135
+2026-07-18,GCP,Compute Engine,Sales,central-india,393.99,hours,0.13231,52.13,2469,102143,Production,RES-00136
+2026-07-18,AWS,S3,Engineering,us-east-1,4390.07,GB-month,0.0282,37.13,1360,39480,Testing,RES-00137
+2026-07-18,Azure,Bandwidth,Engineering,us-west-2,638.82,GB,0.08388,53.58,707,66017,Production,RES-00138
+2026-07-18,Azure,Virtual Machines,Finance,eu-west-1,199.83,hours,0.15919,31.81,1341,149475,Production,RES-00139
+2026-07-19,Azure,Functions,Engineering,central-india,1.94,million_requests,0.1938,0.38,4842,21592,Production,RES-00140
+2026-07-19,Azure,Functions,Sales,ap-south-1,32.35,million_requests,0.19878,6.43,4271,60249,Production,RES-00141
+2026-07-19,AWS,Lambda,Operations,us-west-2,16.15,million_requests,0.20098,3.25,1964,84921,Production,RES-00142
+2026-07-19,Azure,Virtual Machines,Finance,us-east-1,544.76,hours,0.13998,76.26,4848,62887,Production,RES-00143
+2026-07-19,Azure,Functions,Finance,ap-south-1,6.37,million_requests,0.21126,1.35,4975,177678,Production,RES-00144
+2026-07-19,AWS,CloudFront,Finance,us-west-2,4959.45,GB,0.08654,206.02,4716,138160,Development,RES-00145
+2026-07-19,AWS,Lambda,Operations,ap-south-1,14.23,million_requests,0.22574,1.54,2348,37118,Development,RES-00146
+2026-07-19,Azure,Functions,Operations,us-west-2,12.11,million_requests,0.19722,2.39,2586,90013,Production,RES-00147
+2026-07-19,AWS,RDS,Engineering,us-west-2,504.26,hours,0.16818,84.81,3703,161075,Production,RES-00148
+2026-07-20,AWS,EC2,Operations,ap-south-1,507.42,hours,0.10964,55.63,4620,58225,Production,RES-00149
+2026-07-20,AWS,S3,Sales,us-west-2,1902.45,GB-month,0.02552,14.57,3156,129833,Testing,RES-00150
+2026-07-20,GCP,Cloud SQL,Engineering,ap-south-1,285.11,hours,0.19274,54.95,3037,79145,Production,RES-00151
+2026-07-20,Azure,Azure SQL,Finance,us-east-1,470.55,hours,0.17918,40.47,1494,169237,Development,RES-00152
+2026-07-20,GCP,Cloud Storage,Marketing,us-west-2,5726.6,GB-month,0.02127,121.81,4341,53026,Production,RES-00153
+2026-07-20,GCP,Networking,Operations,central-india,3737.71,GB,0.08631,96.77,1749,140115,Testing,RES-00154
+2026-07-20,Azure,Functions,Engineering,eu-west-1,10.27,million_requests,0.18941,1.94,2777,110441,Production,RES-00155
+2026-07-21,AWS,RDS,Sales,us-west-2,84.8,hours,0.1838,15.59,4572,88349,Production,RES-00156
+2026-07-21,GCP,Cloud Functions,Engineering,ap-south-1,13.77,million_requests,0.23932,3.3,4184,60127,Production,RES-00157
+2026-07-21,AWS,EC2,Finance,eu-west-1,707.73,hours,0.10777,22.88,3488,169659,Testing,RES-00158
+2026-07-21,GCP,Compute Engine,Engineering,eu-west-1,151.58,hours,0.14254,21.61,4681,108706,Production,RES-00159
+2026-07-21,AWS,EC2,Marketing,us-west-2,497.72,hours,0.13655,32.62,2953,15992,Development,RES-00160
+2026-07-21,Azure,Bandwidth,Engineering,ap-south-1,1625.72,GB,0.07499,36.58,3975,41876,Testing,RES-00161
+2026-07-21,AWS,RDS,Sales,ap-south-1,612.56,hours,0.20777,61.09,2290,169329,Development,RES-00162
+2026-07-22,AWS,S3,Sales,ap-south-1,8047.98,GB-month,0.02294,184.58,3264,159683,Production,RES-00163
+2026-07-22,AWS,S3,Marketing,us-east-1,569.98,GB-month,0.022,12.54,1090,85301,Production,RES-00164
+2026-07-22,GCP,Compute Engine,Marketing,us-east-1,187.52,hours,0.11936,10.74,993,156614,Development,RES-00165
+2026-07-22,GCP,Cloud SQL,Sales,eu-west-1,332.47,hours,0.18221,60.58,3343,55251,Production,RES-00166
+2026-07-22,GCP,Cloud Storage,Sales,eu-west-1,3374.35,GB-month,0.02061,69.56,3514,47007,Production,RES-00167
+2026-07-22,GCP,Networking,Engineering,us-east-1,917.97,GB,0.08752,80.34,975,78949,Production,RES-00168
+2026-07-22,GCP,Networking,Marketing,us-east-1,1994.94,GB,0.0886,176.76,4988,175900,Production,RES-00169
+2026-07-23,AWS,CloudFront,Engineering,eu-west-1,3686.89,GB,0.08732,321.93,3652,137313,Production,RES-00170
+2026-07-23,GCP,Cloud SQL,Sales,eu-west-1,465.0,hours,0.17109,79.56,819,116022,Production,RES-00171
+2026-07-23,AWS,S3,Sales,us-east-1,3529.79,GB-month,0.02376,83.87,4419,34222,Production,RES-00172
+2026-07-23,AWS,RDS,Marketing,ap-south-1,80.68,hours,0.17769,14.34,3744,112488,Production,RES-00173
+2026-07-23,Azure,Bandwidth,Engineering,central-india,2406.65,GB,0.08424,202.74,4706,91743,Production,RES-00174
+2026-07-23,AWS,EC2,Marketing,eu-west-1,217.02,hours,0.10869,23.59,1579,81677,Production,RES-00175
+2026-07-23,AWS,S3,Engineering,us-east-1,2951.54,GB-month,0.02434,34.49,1306,53042,Development,RES-00176
+2026-07-23,AWS,EC2,Engineering,central-india,648.55,hours,0.13461,87.3,3447,129502,Production,RES-00177
+2026-07-23,AWS,EC2,Engineering,eu-west-1,625.52,hours,0.12913,80.78,3488,29373,Production,RES-00178
+2026-07-24,Azure,Virtual Machines,Engineering,central-india,287.32,hours,0.15773,45.32,1088,108912,Production,RES-00179
+2026-07-24,GCP,Networking,Operations,us-east-1,2493.68,GB,0.09059,225.91,5004,75963,Production,RES-00180
+2026-07-24,AWS,Lambda,Engineering,eu-west-1,6.92,million_requests,0.19951,1.38,4293,157512,Production,RES-00181
+2026-07-24,Azure,Azure SQL,Finance,us-west-2,485.22,hours,0.20177,97.9,4309,168706,Production,RES-00182
+2026-07-24,AWS,Lambda,Finance,us-west-2,16.27,million_requests,0.23128,3.76,2276,105139,Production,RES-00183
+2026-07-24,AWS,CloudFront,Engineering,us-west-2,872.01,GB,0.09078,79.16,5058,77368,Production,RES-00184
+2026-07-24,AWS,Lambda,Sales,eu-west-1,28.97,million_requests,0.24665,7.15,1516,112362,Production,RES-00185
+2026-07-24,Azure,Bandwidth,Operations,us-east-1,4623.31,GB,0.07729,357.34,5105,12775,Production,RES-00186
+2026-07-24,AWS,CloudFront,Marketing,ap-south-1,3730.13,GB,0.09363,349.26,1777,95398,Production,RES-00187
+2026-07-25,AWS,RDS,Sales,central-india,318.76,hours,0.19511,29.85,2188,21789,Development,RES-00188
+2026-07-25,AWS,S3,Sales,us-east-1,8692.2,GB-month,0.02826,245.67,2934,145034,Production,RES-00189
+2026-07-25,AWS,CloudFront,Marketing,central-india,550.48,GB,0.09272,51.04,4651,96897,Production,RES-00190
+2026-07-25,Azure,Azure SQL,Operations,ap-south-1,316.79,hours,0.17794,56.37,3432,33632,Production,RES-00191
+2026-07-25,GCP,Compute Engine,Operations,us-east-1,639.57,hours,0.11521,73.69,1979,169920,Production,RES-00192
+2026-07-25,Azure,Azure SQL,Sales,eu-west-1,321.11,hours,0.18736,60.16,1435,34910,Production,RES-00193
+2026-07-26,Azure,Bandwidth,Engineering,eu-west-1,982.95,GB,0.07271,71.47,1535,28264,Production,RES-00194
+2026-07-26,GCP,Compute Engine,Sales,eu-west-1,131.67,hours,0.13643,5.39,5158,158396,Testing,RES-00195
+2026-07-26,Azure,Blob Storage,Finance,eu-west-1,4857.95,GB-month,0.02618,127.19,2853,173062,Production,RES-00196
+2026-07-26,AWS,S3,Engineering,ap-south-1,501.52,GB-month,0.02808,4.23,4127,152695,Testing,RES-00197
+2026-07-26,AWS,S3,Operations,us-east-1,4860.59,GB-month,0.02795,135.86,4620,107331,Production,RES-00198
+2026-07-26,AWS,Lambda,Engineering,eu-west-1,11.01,million_requests,0.20443,0.68,3010,60055,Testing,RES-00199
+2026-07-27,AWS,CloudFront,Operations,us-east-1,4880.69,GB,0.09341,218.84,3885,72809,Development,RES-00200
+2026-07-27,AWS,CloudFront,Sales,us-west-2,4499.66,GB,0.09628,433.21,3155,85574,Production,RES-00201
+2026-07-27,Azure,Functions,Finance,central-india,13.82,million_requests,0.18067,2.5,2438,133606,Production,RES-00202
+2026-07-27,GCP,Compute Engine,Finance,us-east-1,102.51,hours,0.11972,12.27,4888,156539,Production,RES-00203
+2026-07-27,GCP,Cloud Storage,Engineering,us-west-2,8797.02,GB-month,0.02071,54.66,3020,106584,Testing,RES-00204
+2026-07-27,AWS,EC2,Engineering,us-east-1,663.97,hours,0.12236,81.24,1578,122895,Production,RES-00205
+2026-07-28,AWS,RDS,Marketing,central-india,687.26,hours,0.18439,60.83,1204,27217,Development,RES-00206
+2026-07-28,AWS,RDS,Operations,eu-west-1,573.29,hours,0.1939,111.16,2603,42711,Production,RES-00207
+2026-07-28,AWS,EC2,Sales,ap-south-1,226.33,hours,0.12812,29.0,4761,40370,Production,RES-00208
+2026-07-28,GCP,Cloud Functions,Engineering,us-east-1,18.28,million_requests,0.21255,3.89,4915,85360,Production,RES-00209
+2026-07-28,GCP,Compute Engine,Finance,eu-west-1,122.77,hours,0.13444,16.51,1782,50298,Production,RES-00210
+2026-07-28,Azure,Functions,Operations,us-east-1,31.41,million_requests,0.20073,6.3,3927,22135,Production,RES-00211
+2026-07-28,GCP,Cloud Functions,Sales,ap-south-1,22.4,million_requests,0.23155,5.19,4167,118018,Production,RES-00212
+2026-07-28,AWS,RDS,Sales,ap-south-1,317.38,hours,0.1882,17.92,3530,148436,Testing,RES-00213
+2026-07-29,Azure,Azure SQL,Finance,eu-west-1,163.94,hours,0.16769,13.2,1669,74821,Development,RES-00214
+2026-07-29,Azure,Functions,Operations,ap-south-1,33.47,million_requests,0.18403,6.16,1926,59491,Production,RES-00215
+2026-07-29,AWS,EC2,Marketing,us-east-1,533.22,hours,0.11107,28.43,4672,138214,Development,RES-00216
+2026-07-29,Azure,Blob Storage,Engineering,us-west-2,1232.76,GB-month,0.02353,29.01,1930,151317,Production,RES-00217
+2026-07-29,AWS,Lambda,Finance,us-west-2,28.56,million_requests,0.21924,3.01,4219,85814,Development,RES-00218
+2026-07-29,AWS,CloudFront,Engineering,us-east-1,1990.7,GB,0.08012,159.5,1493,164861,Production,RES-00219
+2026-07-29,AWS,Lambda,Engineering,us-west-2,10.74,million_requests,0.21472,2.31,1289,163333,Production,RES-00220
+2026-07-30,GCP,Compute Engine,Finance,central-india,634.99,hours,0.14816,94.08,2821,115070,Production,RES-00221
+2026-07-30,GCP,Networking,Sales,central-india,451.71,GB,0.07073,31.95,3312,92169,Production,RES-00222
+2026-07-30,Azure,Azure SQL,Marketing,eu-west-1,615.43,hours,0.16349,100.61,3908,49829,Production,RES-00223
+2026-07-30,GCP,Compute Engine,Operations,central-india,649.54,hours,0.12502,38.98,1276,79479,Development,RES-00224
+2026-07-30,AWS,CloudFront,Operations,ap-south-1,2807.16,GB,0.08135,228.36,1669,40526,Production,RES-00225
+2026-07-30,AWS,Lambda,Operations,us-east-1,29.23,million_requests,0.23257,6.8,3719,44242,Production,RES-00226
+2026-07-31,GCP,Compute Engine,Engineering,central-india,513.73,hours,0.14193,72.91,4809,82605,Production,RES-00227
+2026-07-31,AWS,S3,Operations,eu-west-1,3949.39,GB-month,0.02364,93.38,1890,142302,Production,RES-00228
+2026-07-31,GCP,Cloud Functions,Engineering,ap-south-1,0.35,million_requests,0.21599,0.08,4458,73067,Production,RES-00229
+2026-07-31,AWS,CloudFront,Engineering,central-india,490.76,GB,0.08353,19.68,3035,68847,Development,RES-00230
+2026-07-31,AWS,Lambda,Engineering,us-east-1,16.88,million_requests,0.2429,4.1,1579,100441,Production,RES-00231
+2026-07-31,Azure,Functions,Operations,us-east-1,32.33,million_requests,0.18879,6.1,2553,178823,Production,RES-00232
+2026-07-31,GCP,Cloud Functions,Engineering,eu-west-1,6.65,million_requests,0.21013,1.4,2807,51981,Production,RES-00233
+2026-07-31,GCP,Cloud Storage,Operations,eu-west-1,2539.8,GB-month,0.02082,52.87,4312,58307,Production,RES-00234
+2026-08-01,GCP,Cloud SQL,Engineering,eu-west-1,335.48,hours,0.15115,24.34,1082,39206,Development,RES-00235
+2026-08-01,Azure,Azure SQL,Engineering,ap-south-1,624.64,hours,0.1981,37.12,1026,50247,Testing,RES-00236
+2026-08-01,AWS,CloudFront,Engineering,central-india,3811.84,GB,0.07764,295.93,1247,143180,Production,RES-00237
+2026-08-01,GCP,Compute Engine,Finance,ap-south-1,417.57,hours,0.13957,27.98,908,149844,Development,RES-00238
+2026-08-01,Azure,Functions,Engineering,us-west-2,17.7,million_requests,0.20227,3.58,2973,109884,Production,RES-00239
+2026-08-01,AWS,CloudFront,Operations,ap-south-1,3695.79,GB,0.08978,331.82,1838,99879,Production,RES-00240
+2026-08-02,GCP,Compute Engine,Operations,us-east-1,709.88,hours,0.1263,26.9,3948,71731,Testing,RES-00241
+2026-08-02,Azure,Functions,Operations,us-west-2,30.67,million_requests,0.19077,5.85,1122,98784,Production,RES-00242
+2026-08-02,AWS,Lambda,Operations,eu-west-1,27.0,million_requests,0.21287,5.75,4675,51546,Production,RES-00243
+2026-08-02,Azure,Functions,Operations,central-india,24.97,million_requests,0.2053,5.13,810,113712,Production,RES-00244
+2026-08-02,AWS,RDS,Engineering,central-india,333.72,hours,0.21389,71.38,4592,157705,Production,RES-00245
+2026-08-02,Azure,Virtual Machines,Engineering,eu-west-1,646.85,hours,0.13106,40.69,4599,104005,Development,RES-00246
+2026-08-02,GCP,Cloud SQL,Engineering,ap-south-1,693.45,hours,0.18098,125.5,1738,30131,Production,RES-00247
+2026-08-02,Azure,Functions,Marketing,us-east-1,22.49,million_requests,0.18648,4.19,2842,14906,Production,RES-00248
+2026-08-02,GCP,Networking,Engineering,central-india,4863.11,GB,0.08918,433.69,3303,125906,Production,RES-00249
+2026-08-03,AWS,CloudFront,Engineering,us-east-1,644.55,GB,0.07638,49.23,975,178290,Production,RES-00250
+2026-08-03,AWS,EC2,Operations,us-east-1,575.63,hours,0.12528,72.12,2541,160205,Production,RES-00251
+2026-08-03,Azure,Azure SQL,Sales,eu-west-1,301.48,hours,0.18029,54.35,1007,40511,Production,RES-00252
+2026-08-03,GCP,Cloud Functions,Engineering,us-west-2,29.5,million_requests,0.20283,5.98,4988,127256,Production,RES-00253
+2026-08-03,GCP,Networking,Sales,us-east-1,1122.28,GB,0.08473,95.09,3627,164845,Production,RES-00254
+2026-08-03,AWS,CloudFront,Engineering,eu-west-1,3128.22,GB,0.08829,276.19,1398,116755,Production,RES-00255
+2026-08-03,AWS,S3,Sales,ap-south-1,759.23,GB-month,0.0249,9.08,931,80717,Development,RES-00256
+2026-08-03,AWS,CloudFront,Finance,us-west-2,1223.46,GB,0.09314,54.7,2787,103694,Development,RES-00257
+2026-08-03,GCP,Networking,Finance,eu-west-1,4643.45,GB,0.08063,374.4,5015,100814,Production,RES-00258
+2026-08-04,Azure,Functions,Engineering,eu-west-1,32.27,million_requests,0.20166,6.51,3020,105640,Production,RES-00259
+2026-08-04,GCP,Cloud SQL,Finance,eu-west-1,140.92,hours,0.14963,21.09,1513,120557,Production,RES-00260
+2026-08-04,GCP,Cloud SQL,Sales,ap-south-1,178.74,hours,0.1912,34.17,844,174422,Production,RES-00261
+2026-08-04,Azure,Virtual Machines,Engineering,us-west-2,566.17,hours,0.1316,74.51,3587,53998,Production,RES-00262
+2026-08-04,Azure,Bandwidth,Sales,eu-west-1,1158.53,GB,0.07159,24.88,4523,70765,Testing,RES-00263
+2026-08-04,AWS,S3,Marketing,ap-south-1,4788.28,GB-month,0.02615,37.57,5170,133251,Testing,RES-00264
+2026-08-04,GCP,Networking,Engineering,us-west-2,1550.85,GB,0.07955,59.22,3078,52583,Development,RES-00265
+2026-08-04,GCP,Networking,Operations,eu-west-1,1638.21,GB,0.08178,133.98,4293,25538,Production,RES-00266
+2026-08-05,Azure,Azure SQL,Finance,ap-south-1,293.47,hours,0.17388,24.49,3073,33373,Development,RES-00267
+2026-08-05,AWS,RDS,Finance,central-india,565.98,hours,0.19457,110.12,1495,15554,Production,RES-00268
+2026-08-05,AWS,EC2,Marketing,us-east-1,121.57,hours,0.10731,13.05,4854,109730,Production,RES-00269
+2026-08-05,AWS,EC2,Engineering,central-india,364.6,hours,0.11942,43.54,2421,24061,Production,RES-00270
+2026-08-05,GCP,Cloud Functions,Engineering,central-india,31.66,million_requests,0.2148,6.8,3767,37206,Production,RES-00271
+2026-08-05,AWS,CloudFront,Sales,ap-south-1,4768.08,GB,0.08572,408.71,3217,62445,Production,RES-00272
+2026-08-05,Azure,Functions,Engineering,us-west-2,12.46,million_requests,0.21299,2.65,2315,15097,Production,RES-00273
+2026-08-05,AWS,RDS,Marketing,ap-south-1,598.73,hours,0.20236,58.16,906,29270,Development,RES-00274
+2026-08-06,Azure,Azure SQL,Engineering,us-east-1,371.13,hours,0.17777,65.98,891,25977,Production,RES-00275
+2026-08-06,GCP,Compute Engine,Operations,eu-west-1,91.43,hours,0.14566,4.0,1606,99082,Testing,RES-00276
+2026-08-06,AWS,CloudFront,Sales,ap-south-1,4855.02,GB,0.08696,126.66,5065,144609,Testing,RES-00277
+2026-08-06,GCP,Compute Engine,Marketing,central-india,445.98,hours,0.11959,53.34,3466,123328,Production,RES-00278
+2026-08-06,AWS,Lambda,Sales,us-east-1,17.94,million_requests,0.21146,3.79,4520,167883,Production,RES-00279
+2026-08-06,Azure,Bandwidth,Engineering,central-india,2346.42,GB,0.08438,197.99,1486,99536,Production,RES-00280
+2026-08-06,AWS,Lambda,Operations,ap-south-1,8.61,million_requests,0.22899,0.95,2401,92213,Development,RES-00281
+2026-08-06,AWS,CloudFront,Sales,ap-south-1,487.59,GB,0.0897,43.74,5142,156085,Production,RES-00282
+2026-08-06,AWS,S3,Finance,ap-south-1,3081.92,GB-month,0.0275,84.74,4091,134853,Production,RES-00283
+2026-08-07,GCP,Compute Engine,Operations,eu-west-1,154.18,hours,0.14432,22.25,3802,94196,Production,RES-00284
+2026-08-07,AWS,S3,Sales,us-east-1,2650.68,GB-month,0.02291,60.72,1644,86101,Production,RES-00285
+2026-08-07,AWS,RDS,Engineering,eu-west-1,473.21,hours,0.18566,87.86,2179,121424,Production,RES-00286
+2026-08-07,AWS,RDS,Engineering,us-east-1,332.21,hours,0.20723,68.84,726,75476,Production,RES-00287
+2026-08-07,Azure,Blob Storage,Engineering,eu-west-1,3169.0,GB-month,0.02276,72.12,4021,28848,Production,RES-00288
+2026-08-07,GCP,Networking,Engineering,central-india,3831.03,GB,0.07632,292.4,4163,144309,Production,RES-00289
+2026-08-07,Azure,Blob Storage,Operations,central-india,4059.95,GB-month,0.02351,95.45,3112,36652,Production,RES-00290
+2026-08-07,AWS,EC2,Engineering,central-india,619.3,hours,0.11571,71.66,714,92606,Production,RES-00291
+2026-08-08,Azure,Bandwidth,Engineering,us-west-2,1365.76,GB,0.07583,31.07,932,19704,Testing,RES-00292
+2026-08-08,AWS,EC2,Operations,ap-south-1,245.65,hours,0.12134,8.94,2960,133974,Testing,RES-00293
+2026-08-08,AWS,CloudFront,Engineering,eu-west-1,2677.08,GB,0.09638,258.02,4549,50096,Production,RES-00294
+2026-08-08,AWS,EC2,Engineering,eu-west-1,515.22,hours,0.11126,57.32,2463,97168,Production,RES-00295
+2026-08-08,AWS,Lambda,Engineering,eu-west-1,16.43,million_requests,0.21427,1.69,2269,28973,Development,RES-00296
+2026-08-08,Azure,Bandwidth,Engineering,us-east-1,242.95,GB,0.07564,18.38,4750,104977,Production,RES-00297
+2026-08-09,AWS,Lambda,Engineering,ap-south-1,32.8,million_requests,0.22829,3.59,1379,131340,Development,RES-00298
+2026-08-09,Azure,Functions,Engineering,central-india,18.27,million_requests,0.20373,3.72,4218,41889,Production,RES-00299
+2026-08-09,Azure,Blob Storage,Operations,us-east-1,452.09,GB-month,0.02089,9.44,4117,52361,Production,RES-00300
+2026-08-09,AWS,CloudFront,Engineering,us-east-1,1924.17,GB,0.08331,160.31,5110,68953,Production,RES-00301
+2026-08-09,AWS,S3,Engineering,us-east-1,6834.18,GB-month,0.02844,194.37,2280,167992,Production,RES-00302
+2026-08-09,Azure,Functions,Engineering,eu-west-1,26.81,million_requests,0.2199,2.83,2855,162444,Development,RES-00303
+2026-08-10,GCP,Cloud SQL,Sales,ap-south-1,140.38,hours,0.19355,8.15,2088,86843,Testing,RES-00304
+2026-08-10,AWS,Lambda,Marketing,us-east-1,28.01,million_requests,0.22806,3.07,853,99261,Development,RES-00305
+2026-08-10,AWS,CloudFront,Engineering,central-india,2268.67,GB,0.08066,182.99,2563,175160,Production,RES-00306
+2026-08-10,AWS,S3,Operations,us-east-1,3891.14,GB-month,0.02413,45.07,1916,136385,Development,RES-00307
+2026-08-10,AWS,RDS,Engineering,us-west-2,305.24,hours,0.19515,59.57,2962,104604,Production,RES-00308
+2026-08-10,GCP,Cloud SQL,Engineering,ap-south-1,699.26,hours,0.18665,62.65,5063,39890,Development,RES-00309
+2026-08-11,Azure,Azure SQL,Sales,us-east-1,248.61,hours,0.20191,50.2,4930,31351,Production,RES-00310
+2026-08-11,Azure,Blob Storage,Engineering,ap-south-1,7361.52,GB-month,0.02064,151.97,2989,98056,Production,RES-00311
+2026-08-11,AWS,EC2,Engineering,ap-south-1,652.63,hours,0.1114,21.81,1872,66308,Testing,RES-00312
+2026-08-11,Azure,Blob Storage,Finance,ap-south-1,1026.95,GB-month,0.02622,26.93,4137,88499,Production,RES-00313
+2026-08-11,GCP,Cloud Storage,Operations,eu-west-1,1114.77,GB-month,0.02468,27.51,3646,171178,Production,RES-00314
+2026-08-11,AWS,S3,Finance,us-west-2,1791.4,GB-month,0.02784,49.87,4565,54555,Production,RES-00315
+2026-08-12,AWS,Lambda,Engineering,us-east-1,23.01,million_requests,0.19898,4.58,3641,146249,Production,RES-00316
+2026-08-12,Azure,Bandwidth,Operations,eu-west-1,1873.3,GB,0.07647,143.26,1314,90522,Production,RES-00317
+2026-08-12,AWS,S3,Engineering,eu-west-1,1852.94,GB-month,0.0237,43.92,1845,63618,Production,RES-00318
+2026-08-12,AWS,Lambda,Engineering,ap-south-1,13.38,million_requests,0.22721,1.46,3102,56630,Development,RES-00319
+2026-08-12,Azure,Bandwidth,Operations,central-india,2174.04,GB,0.07962,173.09,4271,102490,Production,RES-00320
+2026-08-12,Azure,Bandwidth,Engineering,eu-west-1,3770.02,GB,0.0759,286.14,3229,25603,Production,RES-00321
+2026-08-12,GCP,Cloud Functions,Marketing,central-india,29.52,million_requests,0.23225,3.29,3455,19537,Development,RES-00322
+2026-08-13,Azure,Functions,Operations,us-west-2,14.82,million_requests,0.18578,2.75,4736,68955,Production,RES-00323
+2026-08-13,Azure,Blob Storage,Engineering,us-west-2,6901.47,GB-month,0.02143,71.01,1937,61108,Development,RES-00324
+2026-08-13,GCP,Compute Engine,Marketing,ap-south-1,271.44,hours,0.11574,31.42,1027,134384,Production,RES-00325
+2026-08-13,AWS,CloudFront,Sales,us-east-1,3794.69,GB,0.08522,97.02,1780,93655,Testing,RES-00326
+2026-08-13,AWS,EC2,Marketing,us-west-2,462.83,hours,0.13362,61.84,3480,179161,Production,RES-00327
+2026-08-13,AWS,S3,Engineering,us-west-2,2658.51,GB-month,0.02313,61.5,1155,140364,Production,RES-00328
+2026-08-14,GCP,Cloud SQL,Engineering,central-india,131.38,hours,0.16121,21.18,1001,78760,Production,RES-00329
+2026-08-14,AWS,CloudFront,Engineering,us-east-1,2923.17,GB,0.08313,242.99,3281,64513,Production,RES-00330
+2026-08-14,AWS,CloudFront,Finance,us-east-1,1879.38,GB,0.08735,78.8,3803,121775,Development,RES-00331
+2026-08-14,AWS,EC2,Engineering,eu-west-1,543.2,hours,0.10767,58.49,3975,178402,Production,RES-00332
+2026-08-14,GCP,Networking,Engineering,us-west-2,4275.47,GB,0.07528,321.87,806,91016,Production,RES-00333
+2026-08-14,AWS,RDS,Sales,central-india,713.02,hours,0.17462,124.5,2900,108123,Production,RES-00334
+2026-08-14,AWS,CloudFront,Finance,us-east-1,3441.81,GB,0.08062,277.48,4688,151014,Production,RES-00335
+2026-08-14,AWS,RDS,Marketing,us-west-2,275.51,hours,0.17959,49.48,2780,157299,Production,RES-00336
+2026-08-14,AWS,S3,Operations,us-west-2,6275.35,GB-month,0.02751,172.63,3409,28436,Production,RES-00337
+2026-08-15,AWS,RDS,Engineering,us-east-1,711.8,hours,0.16942,57.88,2209,137675,Development,RES-00338
+2026-08-15,AWS,CloudFront,Sales,eu-west-1,104.13,GB,0.08795,9.16,1586,178529,Production,RES-00339
+2026-08-15,AWS,S3,Engineering,us-east-1,5408.36,GB-month,0.02715,146.84,3812,138516,Production,RES-00340
+2026-08-15,GCP,Cloud Storage,Engineering,central-india,2746.97,GB-month,0.02125,58.36,3103,168566,Production,RES-00341
+2026-08-15,Azure,Bandwidth,Finance,central-india,2461.22,GB,0.06809,167.59,2453,51765,Production,RES-00342
+2026-08-15,Azure,Virtual Machines,Operations,us-east-1,206.71,hours,0.15106,31.22,4470,28285,Production,RES-00343
+2026-08-16,Azure,Bandwidth,Engineering,us-east-1,3798.88,GB,0.08215,312.08,3813,161836,Production,RES-00344
+2026-08-16,Azure,Functions,Engineering,central-india,20.65,million_requests,0.21055,1.3,3837,81325,Testing,RES-00345
+2026-08-16,GCP,Cloud SQL,Operations,eu-west-1,425.24,hours,0.17088,72.66,1421,152804,Production,RES-00346
+2026-08-16,AWS,RDS,Finance,central-india,500.69,hours,0.20278,101.53,3323,43792,Production,RES-00347
+2026-08-16,GCP,Cloud Functions,Marketing,central-india,3.72,million_requests,0.19971,0.74,3118,153833,Production,RES-00348
+2026-08-16,GCP,Cloud SQL,Sales,us-west-2,221.91,hours,0.18204,40.4,1106,163104,Production,RES-00349
+2026-08-17,Azure,Bandwidth,Engineering,eu-west-1,4327.34,GB,0.0801,346.64,2364,99318,Production,RES-00350
+2026-08-17,AWS,S3,Engineering,us-east-1,3423.11,GB-month,0.02814,96.32,2417,96865,Production,RES-00351
+2026-08-17,AWS,CloudFront,Engineering,us-east-1,1947.55,GB,0.09187,85.88,4306,146854,Development,RES-00352
+2026-08-17,AWS,CloudFront,Operations,ap-south-1,302.17,GB,0.0952,28.77,4892,160455,Production,RES-00353
+2026-08-17,Azure,Bandwidth,Engineering,eu-west-1,2518.07,GB,0.06666,80.57,3522,126746,Development,RES-00354
+2026-08-17,GCP,Cloud SQL,Engineering,central-india,681.82,hours,0.19102,130.24,952,101445,Production,RES-00355
+2026-08-17,Azure,Bandwidth,Finance,eu-west-1,528.93,GB,0.07054,37.31,2127,152555,Production,RES-00356
+2026-08-17,AWS,EC2,Marketing,us-west-2,184.45,hours,0.12318,22.72,4336,73839,Production,RES-00357
+2026-08-17,Azure,Blob Storage,Engineering,central-india,8132.16,GB-month,0.0252,61.47,1847,118056,Testing,RES-00358
+2026-08-18,Azure,Functions,Sales,eu-west-1,20.58,million_requests,0.21664,1.34,774,36072,Testing,RES-00359
+2026-08-18,AWS,S3,Marketing,us-west-2,3123.48,GB-month,0.02362,73.79,2982,35154,Production,RES-00360
+2026-08-18,AWS,RDS,Operations,eu-west-1,268.13,hours,0.19404,52.03,1478,52730,Production,RES-00361
+2026-08-18,Azure,Azure SQL,Operations,us-west-2,96.03,hours,0.17068,7.87,1983,54904,Development,RES-00362
+2026-08-18,AWS,RDS,Marketing,ap-south-1,410.61,hours,0.19703,38.83,3752,66284,Development,RES-00363
+2026-08-18,AWS,S3,Engineering,eu-west-1,240.65,GB-month,0.02562,1.85,3647,119575,Testing,RES-00364
+2026-08-18,GCP,Cloud Functions,Marketing,us-east-1,30.09,million_requests,0.19148,2.77,3489,35182,Development,RES-00365
+2026-08-18,AWS,CloudFront,Operations,us-west-2,69.28,GB,0.08464,5.86,1045,157664,Production,RES-00366
+2026-08-19,AWS,S3,Finance,eu-west-1,8048.86,GB-month,0.02624,101.38,4583,32900,Development,RES-00367
+2026-08-19,AWS,Lambda,Engineering,central-india,33.0,million_requests,0.24798,8.18,2663,81082,Production,RES-00368
+2026-08-19,Azure,Azure SQL,Sales,eu-west-1,172.26,hours,0.18714,32.24,4316,51068,Production,RES-00369
+2026-08-19,Azure,Virtual Machines,Operations,us-west-2,395.42,hours,0.15133,28.72,1088,57551,Development,RES-00370
+2026-08-19,Azure,Blob Storage,Operations,us-east-1,8129.13,GB-month,0.02549,99.45,4792,173212,Development,RES-00371
+2026-08-19,AWS,RDS,Marketing,central-india,438.64,hours,0.18412,80.76,968,60476,Production,RES-00372
+2026-08-19,AWS,CloudFront,Finance,us-east-1,3169.25,GB,0.08631,131.3,1531,84003,Development,RES-00373
+2026-08-20,AWS,RDS,Operations,us-west-2,566.39,hours,0.1956,53.18,1592,60186,Development,RES-00374
+2026-08-20,AWS,CloudFront,Operations,us-west-2,3339.67,GB,0.0935,149.89,3982,23262,Development,RES-00375
+2026-08-20,AWS,CloudFront,Sales,us-west-2,4638.4,GB,0.08352,387.38,4050,80731,Production,RES-00376
+2026-08-20,AWS,RDS,Engineering,us-west-2,332.21,hours,0.17935,59.58,4483,42776,Production,RES-00377
+2026-08-20,GCP,Cloud SQL,Operations,ap-south-1,379.05,hours,0.17675,67.0,1015,107247,Production,RES-00378
+2026-08-20,AWS,RDS,Finance,us-west-2,382.17,hours,0.2076,79.34,3318,128708,Production,RES-00379
+2026-08-21,AWS,Lambda,Operations,central-india,20.48,million_requests,0.20992,4.3,4226,136180,Production,RES-00380
+2026-08-21,AWS,Lambda,Engineering,ap-south-1,33.21,million_requests,0.21541,7.15,972,159124,Production,RES-00381
+2026-08-21,GCP,Cloud SQL,Engineering,central-india,100.58,hours,0.16698,8.06,4911,158283,Development,RES-00382
+2026-08-21,Azure,Functions,Finance,eu-west-1,24.89,million_requests,0.20036,2.39,2984,161937,Development,RES-00383
+2026-08-21,AWS,S3,Marketing,us-east-1,2300.58,GB-month,0.02362,16.3,4422,35435,Testing,RES-00384
+2026-08-21,GCP,Networking,Marketing,us-west-2,110.1,GB,0.08197,2.71,3026,98064,Testing,RES-00385
+2026-08-21,GCP,Cloud Storage,Finance,us-west-2,6693.26,GB-month,0.02385,159.62,2085,34959,Production,RES-00386
+2026-08-21,AWS,RDS,Engineering,central-india,435.23,hours,0.1837,79.95,3185,57703,Production,RES-00387
+2026-08-22,AWS,RDS,Marketing,us-west-2,139.59,hours,0.20891,29.16,3880,101638,Production,RES-00388
+2026-08-22,GCP,Compute Engine,Engineering,eu-west-1,199.46,hours,0.1312,26.17,4222,178325,Production,RES-00389
+2026-08-22,AWS,EC2,Sales,eu-west-1,644.53,hours,0.13048,84.1,4468,164243,Production,RES-00390
+2026-08-22,Azure,Bandwidth,Sales,eu-west-1,4599.59,GB,0.06796,312.59,3062,110696,Production,RES-00391
+2026-08-22,AWS,S3,Operations,eu-west-1,7585.97,GB-month,0.02844,215.76,2703,59759,Production,RES-00392
+2026-08-22,GCP,Compute Engine,Operations,us-east-1,307.02,hours,0.13632,20.09,919,105193,Development,RES-00393
+2026-08-22,AWS,RDS,Engineering,eu-west-1,488.19,hours,0.18456,90.1,1226,64795,Production,RES-00394
+2026-08-22,Azure,Blob Storage,Sales,ap-south-1,3530.19,GB-month,0.02524,26.73,3126,131210,Testing,RES-00395
+2026-08-23,Azure,Blob Storage,Operations,central-india,5678.22,GB-month,0.02235,126.92,3102,126153,Production,RES-00396
+2026-08-23,GCP,Cloud Storage,Finance,central-india,5403.14,GB-month,0.02004,108.28,1948,53120,Production,RES-00397
+2026-08-23,AWS,RDS,Engineering,ap-south-1,108.78,hours,0.21034,22.88,1635,128508,Production,RES-00398
+2026-08-23,AWS,RDS,Marketing,us-east-1,461.9,hours,0.18867,87.15,1188,167116,Production,RES-00399
+2026-08-23,AWS,Lambda,Engineering,ap-south-1,34.33,million_requests,0.23588,2.43,955,90155,Testing,RES-00400
+2026-08-23,AWS,CloudFront,Sales,central-india,2283.52,GB,0.08503,194.16,1609,150836,Production,RES-00401
+2026-08-24,Azure,Functions,Marketing,eu-west-1,1.79,million_requests,0.21692,0.39,1917,75961,Production,RES-00402
+2026-08-24,AWS,RDS,Engineering,ap-south-1,228.83,hours,0.17037,38.99,1642,24671,Production,RES-00403
+2026-08-24,AWS,Lambda,Finance,us-west-2,11.37,million_requests,0.23696,1.29,2640,57975,Development,RES-00404
+2026-08-24,Azure,Bandwidth,Finance,us-east-1,2101.41,GB,0.07624,160.22,4065,48066,Production,RES-00405
+2026-08-24,AWS,S3,Finance,central-india,5056.71,GB-month,0.02805,141.84,1257,49710,Production,RES-00406
+2026-08-24,Azure,Virtual Machines,Finance,us-east-1,155.83,hours,0.13109,20.43,791,32059,Production,RES-00407
+2026-08-24,AWS,S3,Marketing,eu-west-1,932.74,GB-month,0.02557,23.85,704,63893,Production,RES-00408
+2026-08-24,Azure,Blob Storage,Engineering,eu-west-1,1063.94,GB-month,0.021,6.7,809,44531,Testing,RES-00409
+2026-08-24,GCP,Compute Engine,Marketing,ap-south-1,136.6,hours,0.14734,6.04,3446,79815,Testing,RES-00410
+2026-08-25,Azure,Azure SQL,Finance,eu-west-1,175.51,hours,0.20506,10.8,2869,75693,Testing,RES-00411
+2026-08-25,Azure,Blob Storage,Engineering,central-india,5153.52,GB-month,0.02445,37.8,4625,37062,Testing,RES-00412
+2026-08-25,Azure,Virtual Machines,Finance,ap-south-1,236.24,hours,0.1543,36.45,4648,17791,Production,RES-00413
+2026-08-25,Azure,Functions,Engineering,central-india,23.66,million_requests,0.17912,4.24,1461,111084,Production,RES-00414
+2026-08-25,Azure,Azure SQL,Engineering,eu-west-1,460.35,hours,0.16812,37.15,4809,106606,Development,RES-00415
+2026-08-25,GCP,Networking,Finance,ap-south-1,475.14,GB,0.07549,35.87,3654,13879,Production,RES-00416
+2026-08-26,AWS,CloudFront,Sales,central-india,2120.47,GB,0.08197,173.81,1458,102488,Production,RES-00417
+2026-08-26,GCP,Cloud Functions,Operations,central-india,5.35,million_requests,0.23467,0.6,1391,145661,Development,RES-00418
+2026-08-26,AWS,RDS,Engineering,eu-west-1,664.97,hours,0.20658,137.37,753,122194,Production,RES-00419
+2026-08-26,AWS,CloudFront,Marketing,us-east-1,1636.25,GB,0.08106,132.64,1857,38693,Production,RES-00420
+2026-08-26,AWS,RDS,Finance,us-east-1,675.58,hours,0.19218,129.83,3628,79276,Production,RES-00421
+2026-08-26,Azure,Bandwidth,Sales,us-west-2,3087.35,GB,0.07143,105.85,3922,136954,Development,RES-00422
+2026-08-27,Azure,Virtual Machines,Engineering,us-east-1,431.29,hours,0.12904,55.65,1626,114548,Production,RES-00423
+2026-08-27,GCP,Networking,Engineering,central-india,2836.9,GB,0.08024,227.62,4410,122059,Production,RES-00424
+2026-08-27,AWS,CloudFront,Engineering,central-india,2990.78,GB,0.08021,115.15,1963,137273,Development,RES-00425
+2026-08-27,AWS,S3,Marketing,ap-south-1,807.6,GB-month,0.02688,21.71,1861,61213,Production,RES-00426
+2026-08-27,GCP,Cloud SQL,Sales,ap-south-1,533.72,hours,0.19151,102.21,1819,27382,Production,RES-00427
+2026-08-27,AWS,RDS,Finance,us-west-2,383.52,hours,0.19539,35.97,1487,64778,Development,RES-00428
+2026-08-28,AWS,EC2,Operations,us-east-1,585.54,hours,0.10761,63.01,3410,74581,Production,RES-00429
+2026-08-28,AWS,S3,Operations,us-east-1,144.37,GB-month,0.0232,3.35,3877,108923,Production,RES-00430
+2026-08-28,AWS,Lambda,Operations,ap-south-1,26.28,million_requests,0.24939,6.55,4141,41555,Production,RES-00431
+2026-08-28,Azure,Azure SQL,Operations,ap-south-1,142.43,hours,0.18875,12.9,1819,16295,Development,RES-00432
+2026-08-28,Azure,Functions,Finance,eu-west-1,7.7,million_requests,0.19003,1.46,3478,50716,Production,RES-00433
+2026-08-28,AWS,RDS,Engineering,us-east-1,365.46,hours,0.18744,68.5,4672,121408,Production,RES-00434
+2026-08-28,Azure,Virtual Machines,Finance,us-west-2,602.09,hours,0.14954,27.01,773,28220,Testing,RES-00435
+2026-08-29,GCP,Cloud Functions,Marketing,us-west-2,9.5,million_requests,0.19692,1.87,1711,31136,Production,RES-00436
+2026-08-29,Azure,Blob Storage,Sales,ap-south-1,1926.81,GB-month,0.02295,44.23,4055,103864,Production,RES-00437
+2026-08-29,GCP,Cloud Storage,Operations,central-india,8684.77,GB-month,0.02202,91.81,4758,19975,Development,RES-00438
+2026-08-29,AWS,S3,Engineering,us-west-2,8583.51,GB-month,0.02327,199.74,943,173175,Production,RES-00439
+2026-08-29,GCP,Cloud Storage,Sales,ap-south-1,5853.2,GB-month,0.02043,119.57,806,169534,Production,RES-00440
+2026-08-29,AWS,Lambda,Sales,us-west-2,15.91,million_requests,0.22978,3.65,1381,38794,Production,RES-00441
+2026-08-29,Azure,Bandwidth,Engineering,us-west-2,1695.27,GB,0.07246,122.84,4258,88302,Production,RES-00442
+2026-08-29,AWS,Lambda,Marketing,us-east-1,24.17,million_requests,0.24759,5.99,1260,83701,Production,RES-00443
+2026-08-29,GCP,Cloud SQL,Engineering,us-east-1,567.05,hours,0.18686,50.86,3231,21545,Development,RES-00444
+2026-08-30,AWS,Lambda,Engineering,eu-west-1,2.42,million_requests,0.2409,0.17,1478,80174,Testing,RES-00445
+2026-08-30,Azure,Functions,Sales,us-east-1,0.23,million_requests,0.20712,0.05,4562,62530,Production,RES-00446
+2026-08-30,AWS,S3,Engineering,eu-west-1,606.53,GB-month,0.02795,16.95,2192,90256,Production,RES-00447
+2026-08-30,GCP,Cloud Storage,Operations,central-india,5447.16,GB-month,0.02331,60.95,1341,50926,Development,RES-00448
+2026-08-30,AWS,EC2,Engineering,central-india,510.07,hours,0.12778,19.55,3418,105944,Testing,RES-00449
+2026-08-30,Azure,Bandwidth,Engineering,us-east-1,71.6,GB,0.07589,5.43,4601,116993,Production,RES-00450
+2026-08-31,AWS,CloudFront,Engineering,eu-west-1,448.7,GB,0.09087,40.77,1357,157164,Production,RES-00451
+2026-08-31,AWS,RDS,Engineering,us-west-2,434.2,hours,0.20178,87.61,1673,120843,Production,RES-00452
+2026-08-31,AWS,S3,Engineering,eu-west-1,8392.97,GB-month,0.02695,226.19,2093,167020,Production,RES-00453
+2026-08-31,GCP,Cloud Functions,Operations,ap-south-1,0.33,million_requests,0.18822,0.06,1651,30393,Production,RES-00454
+2026-08-31,AWS,Lambda,Sales,us-west-2,20.74,million_requests,0.20198,2.01,4535,137647,Development,RES-00455
+2026-08-31,AWS,Lambda,Engineering,us-east-1,9.74,million_requests,0.24004,2.34,851,139667,Production,RES-00456
+2026-08-31,Azure,Virtual Machines,Sales,us-east-1,204.7,hours,0.14679,30.05,2257,93229,Production,RES-00457
+2026-08-31,AWS,S3,Marketing,us-east-1,1561.86,GB-month,0.02286,35.71,2718,172290,Production,RES-00458
+2026-08-31,AWS,S3,Engineering,us-west-2,5110.4,GB-month,0.02797,68.62,4240,62387,Development,RES-00459
+2026-09-01,Azure,Virtual Machines,Engineering,us-west-2,382.45,hours,0.15856,29.11,4308,97993,Development,RES-00460
+2026-09-01,AWS,RDS,Finance,ap-south-1,144.92,hours,0.18245,12.69,867,58011,Development,RES-00461
+2026-09-01,AWS,RDS,Engineering,us-east-1,385.33,hours,0.18393,70.87,3832,22726,Production,RES-00462
+2026-09-01,AWS,S3,Sales,us-west-2,8641.16,GB-month,0.02587,223.51,4981,41113,Production,RES-00463
+2026-09-01,Azure,Functions,Sales,eu-west-1,18.76,million_requests,0.19284,3.62,4389,172295,Production,RES-00464
+2026-09-01,Azure,Virtual Machines,Engineering,us-east-1,202.07,hours,0.14645,29.59,1940,17108,Production,RES-00465
+2026-09-02,AWS,EC2,Finance,us-east-1,541.09,hours,0.12367,66.91,3155,94583,Production,RES-00466
+2026-09-02,Azure,Virtual Machines,Sales,central-india,386.7,hours,0.12416,48.01,1310,170341,Production,RES-00467
+2026-09-02,AWS,RDS,Operations,us-west-2,110.31,hours,0.17026,9.02,1626,16284,Development,RES-00468
+2026-09-02,Azure,Blob Storage,Operations,us-east-1,4959.88,GB-month,0.02393,35.6,2663,61038,Testing,RES-00469
+2026-09-02,AWS,EC2,Engineering,ap-south-1,279.18,hours,0.10599,29.59,5076,84917,Production,RES-00470
+2026-09-02,Azure,Virtual Machines,Marketing,central-india,340.16,hours,0.1541,25.16,4693,97087,Development,RES-00471
+2026-09-02,AWS,EC2,Engineering,central-india,235.31,hours,0.11704,27.54,1543,71026,Production,RES-00472
+2026-09-02,Azure,Azure SQL,Engineering,central-india,297.69,hours,0.19686,58.6,2383,38477,Production,RES-00473
+2026-09-03,Azure,Virtual Machines,Sales,central-india,575.26,hours,0.13749,79.1,4279,161552,Production,RES-00474
+2026-09-03,AWS,EC2,Engineering,us-east-1,308.04,hours,0.12309,37.92,2180,169068,Production,RES-00475
+2026-09-03,Azure,Azure SQL,Sales,central-india,454.49,hours,0.18631,84.68,2131,33085,Production,RES-00476
+2026-09-03,AWS,S3,Sales,us-west-2,4025.27,GB-month,0.0278,111.91,3613,100685,Production,RES-00477
+2026-09-03,GCP,Compute Engine,Engineering,us-west-2,86.48,hours,0.14534,12.57,2982,100402,Production,RES-00478
+2026-09-03,GCP,Cloud SQL,Engineering,us-east-1,436.37,hours,0.15856,20.76,4598,106424,Testing,RES-00479
+2026-09-04,Azure,Bandwidth,Finance,central-india,734.52,GB,0.07962,58.48,1782,175650,Production,RES-00480
+2026-09-04,AWS,S3,Operations,ap-south-1,1080.51,GB-month,0.0265,28.63,2851,120857,Production,RES-00481
+2026-09-04,AWS,RDS,Marketing,central-india,641.91,hours,0.20734,39.93,2555,98671,Testing,RES-00482
+2026-09-04,AWS,CloudFront,Engineering,eu-west-1,713.19,GB,0.0861,61.4,3122,21136,Production,RES-00483
+2026-09-04,AWS,Lambda,Marketing,us-west-2,2.19,million_requests,0.24224,0.26,1974,156608,Development,RES-00484
+2026-09-04,AWS,S3,Finance,ap-south-1,4805.1,GB-month,0.02256,108.41,4625,159583,Production,RES-00485
+2026-09-04,GCP,Cloud SQL,Marketing,central-india,710.15,hours,0.16056,114.02,4063,24759,Production,RES-00486
+2026-09-04,Azure,Bandwidth,Engineering,us-west-2,3001.39,GB,0.07115,213.54,4127,43560,Production,RES-00487
+2026-09-05,AWS,EC2,Operations,us-east-1,564.19,hours,0.11584,65.35,2215,169604,Production,RES-00488
+2026-09-05,Azure,Bandwidth,Marketing,ap-south-1,4954.79,GB,0.08125,402.6,704,61658,Production,RES-00489
+2026-09-05,GCP,Networking,Engineering,us-east-1,3958.31,GB,0.07054,279.22,4263,76928,Production,RES-00490
+2026-09-05,GCP,Cloud Storage,Sales,us-east-1,2862.23,GB-month,0.02489,71.24,3488,149054,Production,RES-00491
+2026-09-05,AWS,RDS,Marketing,eu-west-1,356.69,hours,0.20804,74.21,2542,84085,Production,RES-00492
+2026-09-05,GCP,Networking,Marketing,us-west-2,4199.7,GB,0.08211,165.52,2689,103942,Development,RES-00493
+2026-09-06,Azure,Blob Storage,Sales,ap-south-1,4535.53,GB-month,0.02376,107.75,5166,12416,Production,RES-00494
+2026-09-06,GCP,Cloud SQL,Engineering,ap-south-1,538.92,hours,0.18312,47.37,2230,77863,Development,RES-00495
+2026-09-06,GCP,Networking,Marketing,eu-west-1,3242.12,GB,0.08534,276.68,833,107274,Production,RES-00496
+2026-09-06,Azure,Azure SQL,Sales,central-india,693.81,hours,0.1915,132.86,1258,177973,Production,RES-00497
+2026-09-06,GCP,Cloud SQL,Sales,central-india,190.19,hours,0.17362,33.02,4344,140583,Production,RES-00498
+2026-09-06,Azure,Functions,Engineering,central-india,17.81,million_requests,0.19848,3.53,3755,30242,Production,RES-00499
+2026-09-06,AWS,S3,Finance,central-india,246.77,GB-month,0.02508,6.19,716,39615,Production,RES-00500
+2026-09-06,Azure,Blob Storage,Engineering,ap-south-1,1474.56,GB-month,0.02206,32.52,2236,161317,Production,RES-00501
+2026-09-07,GCP,Cloud SQL,Engineering,us-east-1,387.25,hours,0.1937,75.01,2185,39097,Production,RES-00502
+2026-09-07,GCP,Compute Engine,Operations,ap-south-1,412.3,hours,0.12429,51.24,3189,18643,Production,RES-00503
+2026-09-07,Azure,Functions,Operations,eu-west-1,24.95,million_requests,0.2022,5.04,3502,24741,Production,RES-00504
+2026-09-07,AWS,CloudFront,Operations,us-west-2,2440.39,GB,0.0933,109.29,4354,49710,Development,RES-00505
+2026-09-07,GCP,Cloud Storage,Engineering,us-west-2,2968.65,GB-month,0.02157,64.04,2081,35588,Production,RES-00506
+2026-09-07,AWS,CloudFront,Sales,us-east-1,3970.52,GB,0.08368,159.48,1031,111045,Development,RES-00507
+2026-09-07,GCP,Cloud Functions,Sales,central-india,27.32,million_requests,0.20078,5.49,2457,86839,Production,RES-00508
+2026-09-07,AWS,CloudFront,Sales,eu-west-1,4988.49,GB,0.09402,468.99,1090,136755,Production,RES-00509
+2026-09-08,GCP,Cloud Storage,Engineering,eu-west-1,4560.76,GB-month,0.02062,94.04,2680,169172,Production,RES-00510
+2026-09-08,AWS,RDS,Engineering,us-east-1,224.5,hours,0.19961,44.81,2499,67022,Production,RES-00511
+2026-09-08,Azure,Virtual Machines,Marketing,central-india,313.92,hours,0.12901,19.44,4485,65858,Development,RES-00512
+2026-09-08,GCP,Cloud SQL,Engineering,ap-south-1,614.73,hours,0.17915,110.13,2235,106189,Production,RES-00513
+2026-09-08,GCP,Cloud Storage,Marketing,ap-south-1,1046.86,GB-month,0.02488,26.05,3025,112608,Production,RES-00514
+2026-09-08,AWS,RDS,Engineering,eu-west-1,218.65,hours,0.20694,21.72,2970,101775,Development,RES-00515
+2026-09-08,AWS,Lambda,Sales,us-east-1,2.0,million_requests,0.23684,0.47,1952,70807,Production,RES-00516
+2026-09-08,AWS,S3,Operations,us-west-2,1970.71,GB-month,0.02401,47.32,3131,46129,Production,RES-00517
+2026-09-08,AWS,CloudFront,Engineering,us-east-1,4403.36,GB,0.07607,334.95,1693,47729,Production,RES-00518
+2026-09-09,GCP,Networking,Sales,us-west-2,1095.54,GB,0.07307,80.06,1782,174904,Production,RES-00519
+2026-09-09,Azure,Blob Storage,Engineering,central-india,3178.07,GB-month,0.02497,79.35,3448,143739,Production,RES-00520
+2026-09-09,AWS,CloudFront,Marketing,us-west-2,3702.39,GB,0.07858,290.93,1951,178426,Production,RES-00521
+2026-09-09,Azure,Azure SQL,Engineering,ap-south-1,689.46,hours,0.18719,129.06,1125,70859,Production,RES-00522
+2026-09-09,AWS,S3,Marketing,ap-south-1,6792.36,GB-month,0.02475,168.13,1115,59618,Production,RES-00523
+2026-09-09,AWS,S3,Engineering,us-east-1,2272.16,GB-month,0.02573,28.06,2635,177824,Development,RES-00524
+2026-09-09,AWS,Lambda,Engineering,ap-south-1,15.48,million_requests,0.2356,3.65,2190,132332,Production,RES-00525
+2026-09-09,GCP,Networking,Operations,eu-west-1,4170.21,GB,0.08559,171.32,4094,80953,Development,RES-00526
+2026-09-09,GCP,Networking,Finance,us-east-1,4262.63,GB,0.07937,338.33,3572,133347,Production,RES-00527
+2026-09-10,GCP,Networking,Engineering,central-india,3796.75,GB,0.08987,163.79,1653,164359,Development,RES-00528
+2026-09-10,Azure,Functions,Engineering,eu-west-1,9.07,million_requests,0.21369,0.58,5015,145693,Testing,RES-00529
+2026-09-10,AWS,Lambda,Engineering,us-west-2,17.97,million_requests,0.19876,1.71,1202,132459,Development,RES-00530
+2026-09-10,AWS,CloudFront,Engineering,central-india,470.05,GB,0.0861,40.47,4108,87723,Production,RES-00531
+2026-09-10,GCP,Cloud Functions,Engineering,eu-west-1,9.88,million_requests,0.23546,2.33,1764,39733,Production,RES-00532
+2026-09-10,GCP,Cloud SQL,Engineering,us-west-2,117.39,hours,0.18452,21.66,4451,98108,Production,RES-00533
+2026-09-10,AWS,S3,Marketing,ap-south-1,8655.22,GB-month,0.02642,68.61,3677,149393,Testing,RES-00534
+2026-09-10,GCP,Cloud Storage,Sales,eu-west-1,6846.39,GB-month,0.02486,170.21,3673,26275,Production,RES-00535
+2026-09-10,GCP,Cloud Storage,Engineering,central-india,8357.94,GB-month,0.02485,207.72,3074,33484,Production,RES-00536
+2026-09-11,Azure,Blob Storage,Engineering,ap-south-1,1466.34,GB-month,0.0236,34.61,2161,31981,Production,RES-00537
+2026-09-11,Azure,Functions,Sales,ap-south-1,0.74,million_requests,0.18674,0.14,2568,24892,Production,RES-00538
+2026-09-11,AWS,S3,Engineering,us-east-1,5703.31,GB-month,0.02808,160.16,1408,54947,Production,RES-00539
+2026-09-11,Azure,Functions,Engineering,central-india,15.19,million_requests,0.19629,2.98,3238,178490,Production,RES-00540
+2026-09-11,AWS,RDS,Sales,central-india,481.76,hours,0.19379,44.81,4484,105654,Development,RES-00541
+2026-09-11,Azure,Virtual Machines,Marketing,us-west-2,678.79,hours,0.14593,99.05,1918,115121,Production,RES-00542
+2026-09-11,Azure,Azure SQL,Finance,eu-west-1,361.51,hours,0.19049,68.86,2815,177592,Production,RES-00543
+2026-09-11,GCP,Compute Engine,Engineering,us-west-2,497.68,hours,0.13495,67.16,3771,19079,Production,RES-00544
+2026-09-11,Azure,Bandwidth,Sales,ap-south-1,1452.36,GB,0.07427,107.86,3874,97069,Production,RES-00545
+2026-09-12,AWS,CloudFront,Marketing,us-west-2,4031.24,GB,0.08447,340.52,3724,130649,Production,RES-00546
+2026-09-12,AWS,EC2,Engineering,eu-west-1,299.97,hours,0.13522,40.56,3196,66452,Production,RES-00547
+2026-09-12,Azure,Virtual Machines,Marketing,us-west-2,317.2,hours,0.13061,41.43,1435,30735,Production,RES-00548
+2026-09-12,AWS,RDS,Finance,central-india,689.87,hours,0.16819,116.03,4372,82322,Production,RES-00549
+2026-09-12,Azure,Azure SQL,Sales,central-india,703.64,hours,0.16024,112.75,3301,177797,Production,RES-00550
+2026-09-12,GCP,Networking,Engineering,central-india,3333.41,GB,0.08113,270.44,3904,99892,Production,RES-00551
+2026-09-12,GCP,Networking,Engineering,ap-south-1,710.8,GB,0.0744,52.88,2631,36082,Production,RES-00552
+2026-09-13,Azure,Bandwidth,Marketing,us-east-1,4073.88,GB,0.08318,338.88,2384,100615,Production,RES-00553
+2026-09-13,GCP,Cloud SQL,Marketing,us-east-1,327.28,hours,0.1671,26.25,2835,41917,Development,RES-00554
+2026-09-13,Azure,Blob Storage,Marketing,us-west-2,2038.75,GB-month,0.02542,51.83,3672,41384,Production,RES-00555
+2026-09-13,GCP,Cloud Storage,Engineering,us-west-2,7474.97,GB-month,0.02015,150.65,3220,27992,Production,RES-00556
+2026-09-13,Azure,Bandwidth,Marketing,us-west-2,2510.6,GB,0.07114,178.6,2995,87353,Production,RES-00557
+2026-09-13,Azure,Blob Storage,Finance,ap-south-1,1752.35,GB-month,0.02138,37.47,1119,66441,Production,RES-00558
+2026-09-13,AWS,Lambda,Operations,us-west-2,30.68,million_requests,0.21049,6.46,1643,31187,Production,RES-00559
+2026-09-13,GCP,Cloud SQL,Operations,ap-south-1,459.74,hours,0.19332,88.88,3917,34287,Production,RES-00560
+2026-09-14,AWS,EC2,Engineering,us-west-2,524.67,hours,0.11414,59.89,4893,69937,Production,RES-00561
+2026-09-14,AWS,RDS,Engineering,eu-west-1,171.74,hours,0.21432,36.81,3278,36357,Production,RES-00562
+2026-09-14,Azure,Functions,Engineering,us-east-1,2.11,million_requests,0.18325,0.39,3792,94905,Production,RES-00563
+2026-09-14,Azure,Blob Storage,Finance,us-east-1,2184.61,GB-month,0.02247,49.08,1682,24068,Production,RES-00564
+2026-09-14,AWS,EC2,Operations,eu-west-1,706.96,hours,0.1188,25.2,3939,25554,Testing,RES-00565
+2026-09-14,AWS,EC2,Engineering,us-west-2,370.04,hours,0.1162,43.0,1293,42299,Production,RES-00566
+2026-09-14,Azure,Blob Storage,Operations,us-west-2,4891.7,GB-month,0.02134,104.39,996,95210,Production,RES-00567
+2026-09-14,AWS,RDS,Marketing,us-east-1,190.32,hours,0.21313,40.56,3175,19224,Production,RES-00568
+2026-09-14,Azure,Blob Storage,Engineering,eu-west-1,880.87,GB-month,0.02455,21.63,4727,49245,Production,RES-00569
+2026-09-15,AWS,EC2,Operations,ap-south-1,497.26,hours,0.12628,18.84,4284,113101,Testing,RES-00570
+2026-09-15,GCP,Cloud SQL,Marketing,us-east-1,429.53,hours,0.15508,66.61,2297,22407,Production,RES-00571
+2026-09-15,AWS,S3,Operations,eu-west-1,4037.27,GB-month,0.0269,52.12,2404,128822,Development,RES-00572
+2026-09-15,GCP,Compute Engine,Finance,eu-west-1,249.65,hours,0.1268,31.65,1869,25940,Production,RES-00573
+2026-09-15,GCP,Cloud Functions,Sales,us-east-1,29.02,million_requests,0.23119,6.71,3162,43055,Production,RES-00574
+2026-09-15,GCP,Cloud Storage,Finance,eu-west-1,6362.56,GB-month,0.02028,38.72,4300,87440,Testing,RES-00575
+2026-09-15,AWS,RDS,Sales,ap-south-1,662.46,hours,0.17614,56.01,1965,141235,Development,RES-00576
+2026-09-15,Azure,Blob Storage,Finance,central-india,3718.72,GB-month,0.02412,89.7,1486,85146,Production,RES-00577
+2026-09-15,AWS,RDS,Finance,us-east-1,546.73,hours,0.1825,99.78,2362,90615,Production,RES-00578
+2026-09-16,GCP,Cloud Storage,Marketing,eu-west-1,1685.39,GB-month,0.01994,33.6,4055,140488,Production,RES-00579
+2026-09-16,GCP,Cloud SQL,Engineering,us-east-1,458.29,hours,0.17708,81.16,2203,127374,Production,RES-00580
+2026-09-16,GCP,Cloud SQL,Marketing,us-west-2,275.74,hours,0.18971,52.31,3739,28041,Production,RES-00581
+2026-09-16,Azure,Virtual Machines,Operations,ap-south-1,285.84,hours,0.15333,43.83,4708,141496,Production,RES-00582
+2026-09-16,Azure,Blob Storage,Engineering,ap-south-1,7800.13,GB-month,0.02214,172.71,3046,93236,Production,RES-00583
+2026-09-16,GCP,Cloud SQL,Operations,ap-south-1,717.76,hours,0.15634,112.22,884,99153,Production,RES-00584
+2026-09-16,Azure,Azure SQL,Operations,ap-south-1,481.16,hours,0.1784,41.2,1336,97734,Development,RES-00585
+2026-09-16,Azure,Blob Storage,Marketing,us-east-1,6412.54,GB-month,0.025,76.95,3556,77601,Development,RES-00586
+2026-09-17,AWS,RDS,Finance,eu-west-1,99.99,hours,0.20131,20.13,2834,144044,Production,RES-00587
+2026-09-17,AWS,RDS,Engineering,eu-west-1,383.35,hours,0.1959,75.1,3120,20971,Production,RES-00588
+2026-09-17,GCP,Compute Engine,Engineering,ap-south-1,415.22,hours,0.12387,51.43,2729,100430,Production,RES-00589
+2026-09-17,AWS,CloudFront,Marketing,us-east-1,2050.56,GB,0.08666,177.69,1819,119382,Production,RES-00590
+2026-09-17,GCP,Cloud SQL,Sales,us-west-2,584.99,hours,0.17416,101.88,5180,70073,Production,RES-00591
+2026-09-17,GCP,Cloud Functions,Marketing,ap-south-1,4.63,million_requests,0.22299,0.5,4744,70318,Development,RES-00592
+2026-09-18,GCP,Networking,Engineering,central-india,394.57,GB,0.08066,31.83,1761,25569,Production,RES-00593
+2026-09-18,Azure,Bandwidth,Operations,eu-west-1,2619.75,GB,0.06829,178.9,1138,160614,Production,RES-00594
+2026-09-18,AWS,CloudFront,Engineering,us-east-1,573.78,GB,0.08838,24.34,829,137358,Development,RES-00595
+2026-09-18,GCP,Cloud Storage,Engineering,us-east-1,1902.12,GB-month,0.02336,44.43,1774,71924,Production,RES-00596
+2026-09-18,AWS,S3,Marketing,us-east-1,6142.97,GB-month,0.02246,137.99,1561,175950,Production,RES-00597
+2026-09-18,Azure,Azure SQL,Engineering,us-east-1,177.8,hours,0.16862,29.98,3248,158622,Production,RES-00598
+2026-09-18,Azure,Bandwidth,Marketing,us-east-1,4882.19,GB,0.06664,325.34,2810,135029,Production,RES-00599
+2026-09-19,AWS,Lambda,Engineering,eu-west-1,18.89,million_requests,0.23108,2.1,2429,118741,Development,RES-00600
+2026-09-19,GCP,Cloud Functions,Finance,eu-west-1,9.36,million_requests,0.23146,1.04,2989,64320,Development,RES-00601
+2026-09-19,AWS,EC2,Sales,us-west-2,199.52,hours,0.12216,24.37,2231,14685,Production,RES-00602
+2026-09-19,AWS,CloudFront,Engineering,eu-west-1,1431.1,GB,0.096,41.21,2793,134447,Testing,RES-00603
+2026-09-19,AWS,CloudFront,Sales,central-india,2143.43,GB,0.09282,198.96,3786,105298,Production,RES-00604
+2026-09-19,GCP,Cloud Functions,Operations,eu-west-1,30.21,million_requests,0.19635,2.85,2853,159332,Development,RES-00605
+2026-09-19,AWS,EC2,Operations,central-india,84.7,hours,0.11669,4.74,2000,33550,Development,RES-00606
+2026-09-20,AWS,EC2,Engineering,central-india,218.49,hours,0.13662,8.96,4761,113597,Testing,RES-00607
+2026-09-20,AWS,S3,Engineering,us-east-1,7305.25,GB-month,0.02462,179.85,1631,86732,Production,RES-00608
+2026-09-20,Azure,Bandwidth,Sales,eu-west-1,3583.61,GB,0.08545,306.21,2130,70850,Production,RES-00609
+2026-09-20,AWS,S3,Marketing,us-east-1,8465.85,GB-month,0.02608,220.78,815,99419,Production,RES-00610
+2026-09-20,GCP,Cloud Storage,Sales,us-west-2,5615.13,GB-month,0.02471,138.73,4361,144360,Production,RES-00611
+2026-09-20,GCP,Cloud Functions,Operations,us-west-2,21.73,million_requests,0.18802,4.08,4377,45860,Production,RES-00612
+2026-09-20,Azure,Blob Storage,Sales,us-east-1,8291.23,GB-month,0.02085,82.97,3611,169873,Development,RES-00613
+2026-09-20,AWS,CloudFront,Operations,eu-west-1,140.24,GB,0.07535,10.57,4281,97893,Production,RES-00614
+2026-09-21,AWS,CloudFront,Engineering,ap-south-1,3664.56,GB,0.09579,351.02,3258,178697,Production,RES-00615
+2026-09-21,GCP,Cloud Functions,Marketing,eu-west-1,2.58,million_requests,0.22062,0.57,4445,110476,Production,RES-00616
+2026-09-21,GCP,Compute Engine,Sales,central-india,391.14,hours,0.13947,54.55,4984,131327,Production,RES-00617
+2026-09-21,Azure,Blob Storage,Marketing,central-india,1151.36,GB-month,0.02308,12.76,5104,143128,Development,RES-00618
+2026-09-21,AWS,RDS,Finance,us-east-1,407.71,hours,0.17538,71.5,1978,169965,Production,RES-00619
+2026-09-21,AWS,RDS,Sales,ap-south-1,96.77,hours,0.19299,8.96,1578,142444,Development,RES-00620
+2026-09-21,AWS,S3,Finance,us-east-1,2798.91,GB-month,0.023,19.31,4489,150447,Testing,RES-00621
+2026-09-21,Azure,Functions,Engineering,us-east-1,22.94,million_requests,0.19469,4.47,4121,103906,Production,RES-00622
+2026-09-22,AWS,RDS,Engineering,ap-south-1,590.73,hours,0.20408,57.87,2992,15263,Development,RES-00623
+2026-09-22,AWS,Lambda,Marketing,eu-west-1,13.27,million_requests,0.24365,0.97,4103,39456,Testing,RES-00624
+2026-09-22,AWS,Lambda,Sales,us-east-1,9.14,million_requests,0.23794,2.18,4997,101832,Production,RES-00625
+2026-09-22,AWS,S3,Marketing,us-east-1,1704.77,GB-month,0.02599,44.3,1779,50377,Production,RES-00626
+2026-09-22,Azure,Blob Storage,Engineering,us-west-2,2208.06,GB-month,0.02042,45.09,5027,63765,Production,RES-00627
+2026-09-22,GCP,Networking,Engineering,central-india,2858.43,GB,0.08764,250.51,2427,51696,Production,RES-00628
+2026-09-22,AWS,S3,Engineering,us-west-2,7913.43,GB-month,0.02793,221.01,3227,30418,Production,RES-00629
+2026-09-23,AWS,RDS,Finance,us-west-2,619.04,hours,0.2153,133.28,3196,113584,Production,RES-00630
+2026-09-23,Azure,Functions,Marketing,us-west-2,20.53,million_requests,0.17834,3.66,2204,130376,Production,RES-00631
+2026-09-23,AWS,CloudFront,Finance,us-west-2,915.84,GB,0.07814,21.47,2172,111737,Testing,RES-00632
+2026-09-23,Azure,Virtual Machines,Operations,central-india,258.31,hours,0.14678,11.37,1759,24783,Testing,RES-00633
+2026-09-23,Azure,Virtual Machines,Marketing,us-west-2,610.24,hours,0.15851,96.73,3113,87315,Production,RES-00634
+2026-09-23,Azure,Azure SQL,Sales,ap-south-1,259.33,hours,0.19471,24.24,1786,41935,Development,RES-00635
+2026-09-23,AWS,EC2,Marketing,central-india,717.52,hours,0.10894,37.52,3062,13014,Development,RES-00636
+2026-09-23,AWS,S3,Finance,us-east-1,6957.98,GB-month,0.02212,73.89,2922,125086,Development,RES-00637
+2026-09-23,Azure,Azure SQL,Finance,us-east-1,343.46,hours,0.16719,57.42,1287,76658,Production,RES-00638
+2026-09-24,AWS,Lambda,Marketing,eu-west-1,4.45,million_requests,0.20014,0.43,1730,62453,Development,RES-00639
+2026-09-24,AWS,CloudFront,Sales,us-west-2,469.63,GB,0.08394,39.42,5013,141927,Production,RES-00640
+2026-09-24,GCP,Cloud SQL,Marketing,ap-south-1,516.09,hours,0.15996,39.63,5172,104527,Development,RES-00641
+2026-09-24,GCP,Cloud Functions,Marketing,us-west-2,17.71,million_requests,0.18972,3.36,791,123924,Production,RES-00642
+2026-09-24,GCP,Cloud Functions,Engineering,us-east-1,1.23,million_requests,0.23884,0.29,3776,94903,Production,RES-00643
+2026-09-24,AWS,RDS,Operations,us-west-2,544.45,hours,0.18122,98.66,1686,23842,Production,RES-00644
+2026-09-24,Azure,Blob Storage,Sales,us-east-1,6740.33,GB-month,0.02484,167.45,3031,133650,Production,RES-00645
+2026-09-24,AWS,S3,Operations,ap-south-1,2540.72,GB-month,0.02729,69.33,1144,38946,Production,RES-00646
+2026-09-24,Azure,Bandwidth,Engineering,ap-south-1,2900.59,GB,0.07192,208.6,1088,159225,Production,RES-00647
+2026-09-25,AWS,EC2,Operations,central-india,130.6,hours,0.12086,7.58,1557,111172,Development,RES-00648
+2026-09-25,Azure,Virtual Machines,Sales,central-india,510.09,hours,0.15119,23.14,4524,23991,Testing,RES-00649
+2026-09-25,GCP,Cloud SQL,Marketing,us-east-1,397.91,hours,0.18186,72.36,4675,17789,Production,RES-00650
+2026-09-25,AWS,S3,Operations,central-india,3050.03,GB-month,0.02458,74.98,2655,88329,Production,RES-00651
+2026-09-25,GCP,Cloud Functions,Operations,us-west-2,11.4,million_requests,0.2316,1.27,3632,162275,Development,RES-00652
+2026-09-25,AWS,S3,Operations,us-east-1,6109.02,GB-month,0.02504,152.94,4588,148070,Production,RES-00653
+2026-09-25,AWS,S3,Engineering,eu-west-1,4658.46,GB-month,0.0234,109.01,3171,120817,Production,RES-00654
+2026-09-25,Azure,Bandwidth,Operations,eu-west-1,4254.84,GB,0.07245,308.28,1191,92112,Production,RES-00655
+2026-09-25,AWS,EC2,Engineering,us-east-1,253.62,hours,0.12583,31.91,2712,173290,Production,RES-00656
+2026-09-26,AWS,EC2,Engineering,ap-south-1,208.43,hours,0.10563,22.02,772,91592,Production,RES-00657
+2026-09-26,AWS,S3,Operations,us-west-2,2014.17,GB-month,0.02402,14.51,4519,89902,Testing,RES-00658
+2026-09-26,GCP,Cloud SQL,Engineering,central-india,346.71,hours,0.18806,65.2,2533,160190,Production,RES-00659
+2026-09-26,AWS,CloudFront,Engineering,eu-west-1,4586.34,GB,0.08485,186.79,1434,25957,Development,RES-00660
+2026-09-26,Azure,Virtual Machines,Sales,eu-west-1,639.93,hours,0.13316,85.22,3783,38462,Production,RES-00661
+2026-09-26,AWS,CloudFront,Engineering,us-east-1,754.3,GB,0.07726,58.28,2539,34240,Production,RES-00662
+2026-09-27,GCP,Compute Engine,Operations,central-india,551.78,hours,0.1481,39.22,909,67417,Development,RES-00663
+2026-09-27,AWS,S3,Finance,eu-west-1,4297.45,GB-month,0.02359,48.66,4554,83375,Development,RES-00664
+2026-09-27,GCP,Cloud Functions,Finance,us-west-2,16.85,million_requests,0.21346,3.6,3708,161295,Production,RES-00665
+2026-09-27,GCP,Cloud Functions,Finance,ap-south-1,4.86,million_requests,0.20101,0.98,2240,148637,Production,RES-00666
+2026-09-27,AWS,EC2,Engineering,us-east-1,237.39,hours,0.12469,14.21,2258,85190,Development,RES-00667
+2026-09-27,Azure,Bandwidth,Engineering,central-india,2557.73,GB,0.0689,176.22,2251,82280,Production,RES-00668
+2026-09-27,Azure,Azure SQL,Engineering,central-india,295.43,hours,0.19604,57.92,3456,54067,Production,RES-00669
+2026-09-27,Azure,Blob Storage,Finance,us-east-1,3155.03,GB-month,0.02166,20.5,2124,160635,Testing,RES-00670
+2026-09-28,Azure,Functions,Engineering,ap-south-1,22.41,million_requests,0.18689,4.19,779,49907,Production,RES-00671
+2026-09-28,GCP,Cloud Storage,Engineering,us-west-2,4044.28,GB-month,0.02289,92.57,2478,157972,Production,RES-00672
+2026-09-28,AWS,CloudFront,Marketing,us-east-1,2438.56,GB,0.09522,232.21,1654,103541,Production,RES-00673
+2026-09-28,AWS,Lambda,Engineering,central-india,17.66,million_requests,0.22241,1.18,2865,166890,Testing,RES-00674
+2026-09-28,Azure,Virtual Machines,Engineering,eu-west-1,444.57,hours,0.131,58.24,3167,131181,Production,RES-00675
+2026-09-28,Azure,Blob Storage,Engineering,us-west-2,153.92,GB-month,0.02069,3.18,2900,84342,Production,RES-00676
+2026-09-28,AWS,Lambda,Marketing,us-west-2,34.92,million_requests,0.24601,8.59,1688,110332,Production,RES-00677
+2026-09-28,GCP,Networking,Engineering,central-india,727.32,GB,0.08464,29.55,2743,94501,Development,RES-00678
+2026-09-28,AWS,Lambda,Operations,us-west-2,6.51,million_requests,0.20433,1.33,2709,92507,Production,RES-00679
+2026-09-29,GCP,Networking,Finance,us-east-1,2340.02,GB,0.08735,204.39,1639,174566,Production,RES-00680
+2026-09-29,AWS,Lambda,Marketing,eu-west-1,18.21,million_requests,0.23255,4.23,2663,157277,Production,RES-00681
+2026-09-29,GCP,Cloud SQL,Finance,us-east-1,400.39,hours,0.17349,69.46,771,163724,Production,RES-00682
+2026-09-29,Azure,Azure SQL,Engineering,eu-west-1,343.22,hours,0.17722,29.2,3692,152827,Development,RES-00683
+2026-09-29,AWS,EC2,Sales,ap-south-1,271.6,hours,0.12689,34.46,4790,114098,Production,RES-00684
+2026-09-29,AWS,Lambda,Operations,central-india,4.48,million_requests,0.20252,0.91,1031,14582,Production,RES-00685
+2026-09-29,AWS,CloudFront,Engineering,ap-south-1,1542.24,GB,0.07785,120.06,2630,31916,Production,RES-00686
+2026-09-29,AWS,Lambda,Sales,us-east-1,28.23,million_requests,0.20077,2.72,1607,157046,Development,RES-00687
+2026-09-30,GCP,Cloud SQL,Marketing,eu-west-1,258.37,hours,0.17194,44.42,1256,160884,Production,RES-00688
+2026-09-30,AWS,CloudFront,Sales,ap-south-1,1502.21,GB,0.08006,120.26,1622,86344,Production,RES-00689
+2026-09-30,Azure,Blob Storage,Engineering,eu-west-1,5301.79,GB-month,0.02335,59.41,2013,105142,Development,RES-00690
+2026-09-30,AWS,RDS,Finance,ap-south-1,175.83,hours,0.19668,34.58,4121,113247,Production,RES-00691
+2026-09-30,AWS,Lambda,Operations,central-india,24.39,million_requests,0.21613,5.27,3582,179952,Production,RES-00692
+2026-09-30,AWS,CloudFront,Finance,us-west-2,3475.37,GB,0.08543,296.89,958,49107,Production,RES-00693
+2026-10-01,GCP,Cloud SQL,Sales,ap-south-1,195.13,hours,0.18842,36.77,2944,35902,Production,RES-00694
+2026-10-01,Azure,Functions,Operations,eu-west-1,7.74,million_requests,0.18227,0.68,1247,48803,Development,RES-00695
+2026-10-01,AWS,RDS,Operations,central-india,559.25,hours,0.2002,53.74,2157,110513,Development,RES-00696
+2026-10-01,AWS,CloudFront,Finance,ap-south-1,4404.89,GB,0.08528,375.67,1424,43928,Production,RES-00697
+2026-10-01,AWS,S3,Finance,us-west-2,6843.68,GB-month,0.02609,178.58,3924,123213,Production,RES-00698
+2026-10-01,AWS,Lambda,Marketing,ap-south-1,25.41,million_requests,0.22973,5.84,1391,100619,Production,RES-00699
+2026-10-01,GCP,Compute Engine,Engineering,us-west-2,420.16,hours,0.14146,17.83,3378,20172,Testing,RES-00700
+2026-10-01,GCP,Cloud SQL,Marketing,ap-south-1,554.77,hours,0.16012,88.83,3810,159480,Production,RES-00701
+2026-10-01,AWS,CloudFront,Engineering,eu-west-1,1836.47,GB,0.09059,166.37,4564,49454,Production,RES-00702
+2026-10-02,AWS,EC2,Engineering,eu-west-1,85.91,hours,0.11716,10.07,789,65466,Production,RES-00703
+2026-10-02,AWS,Lambda,Marketing,ap-south-1,11.23,million_requests,0.24352,2.74,4833,109804,Production,RES-00704
+2026-10-02,AWS,EC2,Engineering,eu-west-1,664.96,hours,0.13401,42.77,4156,49620,Development,RES-00705
+2026-10-02,AWS,Lambda,Engineering,us-east-1,22.23,million_requests,0.20445,4.55,1610,166458,Production,RES-00706
+2026-10-02,AWS,RDS,Operations,us-east-1,307.43,hours,0.19662,29.01,2132,49555,Development,RES-00707
+2026-10-02,AWS,CloudFront,Engineering,eu-west-1,1129.84,GB,0.08945,101.06,1876,140832,Production,RES-00708
+2026-10-03,AWS,EC2,Finance,ap-south-1,529.2,hours,0.11817,62.54,4183,46074,Production,RES-00709
+2026-10-03,Azure,Blob Storage,Engineering,central-india,2692.24,GB-month,0.02327,62.65,3968,143816,Production,RES-00710
+2026-10-03,Azure,Azure SQL,Finance,eu-west-1,642.63,hours,0.18786,57.95,4837,66311,Development,RES-00711
+2026-10-03,Azure,Functions,Finance,eu-west-1,1.09,million_requests,0.17639,0.19,2149,154841,Production,RES-00712
+2026-10-03,AWS,CloudFront,Marketing,us-west-2,4483.87,GB,0.079,354.23,3467,106369,Production,RES-00713
+2026-10-03,GCP,Networking,Engineering,us-west-2,2019.86,GB,0.07551,152.52,1378,37374,Production,RES-00714
+2026-10-03,AWS,CloudFront,Operations,central-india,1166.34,GB,0.08412,29.43,1416,94138,Testing,RES-00715
+2026-10-03,AWS,RDS,Sales,eu-west-1,431.77,hours,0.19697,85.05,1936,97382,Production,RES-00716
+2026-10-04,AWS,Lambda,Engineering,us-east-1,32.28,million_requests,0.22294,7.2,5116,116760,Production,RES-00717
+2026-10-04,AWS,S3,Marketing,us-west-2,3158.45,GB-month,0.02494,78.78,4940,96963,Production,RES-00718
+2026-10-04,GCP,Cloud Functions,Finance,us-west-2,12.38,million_requests,0.22397,2.77,4487,41309,Production,RES-00719
+2026-10-04,Azure,Azure SQL,Engineering,eu-west-1,344.71,hours,0.19509,20.17,5140,81940,Testing,RES-00720
+2026-10-04,GCP,Networking,Finance,us-west-2,1751.15,GB,0.07798,65.55,1226,179130,Development,RES-00721
+2026-10-04,Azure,Virtual Machines,Marketing,ap-south-1,631.57,hours,0.1437,43.56,4384,61485,Development,RES-00722
+2026-10-05,Azure,Virtual Machines,Operations,us-west-2,264.37,hours,0.14176,37.48,2727,127330,Production,RES-00723
+2026-10-05,AWS,CloudFront,Marketing,ap-south-1,627.68,GB,0.09527,17.94,4090,42260,Testing,RES-00724
+2026-10-05,GCP,Cloud Functions,Engineering,eu-west-1,10.88,million_requests,0.20837,2.27,2977,55622,Production,RES-00725
+2026-10-05,Azure,Azure SQL,Engineering,ap-south-1,666.68,hours,0.2041,136.07,2677,42246,Production,RES-00726
+2026-10-05,AWS,S3,Engineering,us-west-2,4550.32,GB-month,0.02236,48.84,2849,51346,Development,RES-00727
+2026-10-05,AWS,EC2,Operations,ap-south-1,284.14,hours,0.1346,38.24,3496,55518,Production,RES-00728
+2026-10-05,GCP,Cloud Storage,Operations,ap-south-1,2563.55,GB-month,0.02313,28.46,2875,36495,Development,RES-00729
+2026-10-05,Azure,Virtual Machines,Engineering,us-east-1,287.84,hours,0.14466,41.64,982,63816,Production,RES-00730
+2026-10-06,AWS,CloudFront,Operations,central-india,2104.78,GB,0.08914,187.62,2086,135226,Production,RES-00731
+2026-10-06,AWS,S3,Engineering,ap-south-1,6476.26,GB-month,0.02607,168.82,3885,152651,Production,RES-00732
+2026-10-06,AWS,Lambda,Engineering,us-east-1,0.35,million_requests,0.22244,0.08,5072,100756,Production,RES-00733
+2026-10-06,Azure,Azure SQL,Engineering,us-west-2,114.75,hours,0.19894,22.83,2183,15805,Production,RES-00734
+2026-10-06,Azure,Azure SQL,Marketing,central-india,516.23,hours,0.16413,84.73,1444,125387,Production,RES-00735
+2026-10-06,GCP,Compute Engine,Finance,central-india,562.12,hours,0.13275,74.62,5168,55227,Production,RES-00736
+2026-10-06,AWS,CloudFront,Finance,us-east-1,147.61,GB,0.07595,11.21,2202,168220,Production,RES-00737
+2026-10-07,AWS,EC2,Finance,central-india,663.03,hours,0.11823,23.52,1802,108973,Testing,RES-00738
+2026-10-07,AWS,RDS,Engineering,us-west-2,145.52,hours,0.19491,28.36,2017,158805,Production,RES-00739
+2026-10-07,AWS,EC2,Finance,ap-south-1,82.85,hours,0.11162,9.25,2690,27386,Production,RES-00740
+2026-10-07,GCP,Cloud Storage,Operations,us-west-2,6441.08,GB-month,0.02295,147.8,2526,134224,Production,RES-00741
+2026-10-07,AWS,EC2,Finance,ap-south-1,267.7,hours,0.11515,30.82,3241,163606,Production,RES-00742
+2026-10-07,Azure,Blob Storage,Marketing,us-east-1,1016.16,GB-month,0.02515,25.56,2992,27547,Production,RES-00743
+2026-10-08,AWS,S3,Sales,us-west-2,7894.77,GB-month,0.02591,98.2,2284,83048,Development,RES-00744
+2026-10-08,AWS,RDS,Marketing,us-east-1,179.11,hours,0.21095,37.78,4457,73902,Production,RES-00745
+2026-10-08,AWS,Lambda,Operations,us-west-2,17.27,million_requests,0.2483,1.29,3657,159040,Testing,RES-00746
+2026-10-08,GCP,Networking,Finance,central-india,2907.83,GB,0.08537,119.16,4041,41868,Development,RES-00747
+2026-10-08,Azure,Functions,Engineering,central-india,13.37,million_requests,0.18639,0.75,4224,30864,Testing,RES-00748
+2026-10-08,GCP,Cloud Functions,Engineering,eu-west-1,11.76,million_requests,0.20928,2.46,3138,156927,Production,RES-00749
+2026-10-08,Azure,Bandwidth,Marketing,ap-south-1,1244.98,GB,0.07111,26.56,4451,27549,Testing,RES-00750
+2026-10-09,Azure,Azure SQL,Sales,eu-west-1,484.63,hours,0.20514,99.42,2209,110439,Production,RES-00751
+2026-10-09,AWS,S3,Engineering,us-west-2,3187.94,GB-month,0.02615,83.36,2614,128549,Production,RES-00752
+2026-10-09,AWS,S3,Engineering,us-east-1,3020.48,GB-month,0.02256,68.15,4830,145465,Production,RES-00753
+2026-10-09,GCP,Cloud Functions,Engineering,us-west-2,21.16,million_requests,0.2351,4.97,1353,141307,Production,RES-00754
+2026-10-09,AWS,RDS,Sales,us-west-2,182.93,hours,0.18488,33.82,4041,59047,Production,RES-00755
+2026-10-09,Azure,Functions,Sales,us-west-2,12.02,million_requests,0.1782,2.14,4432,115206,Production,RES-00756
+2026-10-09,Azure,Bandwidth,Engineering,us-west-2,3756.25,GB,0.07899,142.42,1012,140239,Development,RES-00757
+2026-10-09,GCP,Cloud Storage,Sales,eu-west-1,8148.78,GB-month,0.02467,201.03,3659,117480,Production,RES-00758
+2026-10-10,AWS,Lambda,Sales,us-west-2,2.89,million_requests,0.20173,0.58,4281,163231,Production,RES-00759
+2026-10-10,GCP,Cloud SQL,Finance,central-india,610.06,hours,0.16355,47.89,3382,36416,Development,RES-00760
+2026-10-10,GCP,Networking,Marketing,us-east-1,3424.86,GB,0.07572,259.32,4011,133225,Production,RES-00761
+2026-10-10,AWS,RDS,Engineering,central-india,581.38,hours,0.17653,49.26,1923,51981,Development,RES-00762
+2026-10-10,GCP,Cloud Functions,Engineering,us-east-1,32.57,million_requests,0.21548,7.02,2670,77129,Production,RES-00763
+2026-10-10,GCP,Compute Engine,Finance,eu-west-1,279.8,hours,0.12541,35.09,2382,127556,Production,RES-00764
+2026-10-10,AWS,RDS,Engineering,ap-south-1,173.78,hours,0.19451,33.8,2466,134530,Production,RES-00765
+2026-10-10,AWS,EC2,Engineering,us-east-1,251.3,hours,0.12977,15.65,3792,67641,Development,RES-00766
+2026-10-11,Azure,Virtual Machines,Finance,us-west-2,174.56,hours,0.13606,7.13,840,177113,Testing,RES-00767
+2026-10-11,Azure,Blob Storage,Sales,us-east-1,5849.31,GB-month,0.02592,45.49,727,61791,Testing,RES-00768
+2026-10-11,GCP,Networking,Marketing,us-east-1,3307.26,GB,0.07928,262.2,2307,73730,Production,RES-00769
+2026-10-11,AWS,Lambda,Operations,eu-west-1,5.61,million_requests,0.20099,0.34,1618,75257,Testing,RES-00770
+2026-10-11,GCP,Networking,Sales,us-west-2,4141.91,GB,0.07772,321.92,5022,135592,Production,RES-00771
+2026-10-11,AWS,RDS,Engineering,us-east-1,191.71,hours,0.21322,19.62,3285,115477,Development,RES-00772
+2026-10-11,AWS,RDS,Marketing,eu-west-1,518.6,hours,0.17267,89.55,1563,18948,Production,RES-00773
+2026-10-11,Azure,Virtual Machines,Engineering,us-west-2,170.49,hours,0.14207,11.63,4343,124820,Development,RES-00774
+2026-10-12,Azure,Functions,Operations,us-east-1,23.96,million_requests,0.18267,4.38,4845,47212,Production,RES-00775
+2026-10-12,Azure,Azure SQL,Operations,eu-west-1,80.2,hours,0.1748,14.02,4900,73514,Production,RES-00776
+2026-10-12,GCP,Cloud Storage,Operations,central-india,3767.73,GB-month,0.02363,89.02,2954,64518,Production,RES-00777
+2026-10-12,Azure,Bandwidth,Engineering,us-west-2,1290.02,GB,0.0848,52.51,2099,63451,Development,RES-00778
+2026-10-12,AWS,RDS,Engineering,us-west-2,152.14,hours,0.19813,30.14,2234,158983,Production,RES-00779
+2026-10-12,AWS,EC2,Finance,us-east-1,458.55,hours,0.10876,23.94,3696,102247,Development,RES-00780
+2026-10-13,AWS,RDS,Engineering,us-west-2,203.36,hours,0.17439,35.46,5115,115958,Production,RES-00781
+2026-10-13,AWS,RDS,Engineering,us-west-2,260.29,hours,0.21241,55.29,2632,168392,Production,RES-00782
+2026-10-13,AWS,S3,Operations,central-india,7588.74,GB-month,0.02537,192.54,4347,152710,Production,RES-00783
+2026-10-13,GCP,Cloud Storage,Sales,eu-west-1,3387.57,GB-month,0.01937,65.6,2040,27488,Production,RES-00784
+2026-10-13,Azure,Bandwidth,Marketing,eu-west-1,1485.74,GB,0.08495,126.21,3399,131176,Production,RES-00785
+2026-10-13,Azure,Functions,Finance,central-india,12.39,million_requests,0.18516,2.29,1995,50495,Production,RES-00786
+2026-10-14,GCP,Networking,Engineering,us-west-2,788.89,GB,0.08973,70.79,1866,73126,Production,RES-00787
+2026-10-14,AWS,S3,Operations,us-east-1,5994.19,GB-month,0.02302,137.96,4013,44609,Production,RES-00788
+2026-10-14,GCP,Compute Engine,Engineering,us-east-1,632.15,hours,0.12542,79.28,719,33531,Production,RES-00789
+2026-10-14,GCP,Cloud SQL,Operations,ap-south-1,526.88,hours,0.1666,42.13,3375,66489,Development,RES-00790
+2026-10-14,Azure,Functions,Operations,ap-south-1,10.45,million_requests,0.20146,2.11,4935,115103,Production,RES-00791
+2026-10-14,AWS,Lambda,Marketing,ap-south-1,20.03,million_requests,0.22984,4.6,3750,165763,Production,RES-00792
+2026-10-14,AWS,EC2,Finance,eu-west-1,123.07,hours,0.1336,16.44,2732,164949,Production,RES-00793
+2026-10-14,Azure,Azure SQL,Engineering,eu-west-1,354.66,hours,0.19158,67.95,3421,19916,Production,RES-00794
+2026-10-15,AWS,Lambda,Marketing,eu-west-1,15.53,million_requests,0.2414,3.75,3522,175034,Production,RES-00795
+2026-10-15,AWS,Lambda,Finance,us-west-2,21.59,million_requests,0.19419,4.19,2102,159564,Production,RES-00796
+2026-10-15,Azure,Functions,Sales,us-east-1,14.86,million_requests,0.18535,2.75,965,175496,Production,RES-00797
+2026-10-15,AWS,RDS,Engineering,eu-west-1,535.3,hours,0.16958,90.77,3709,42441,Production,RES-00798
+2026-10-15,AWS,RDS,Sales,ap-south-1,478.54,hours,0.17844,85.39,4227,141315,Production,RES-00799
+2026-10-15,AWS,RDS,Finance,us-west-2,364.74,hours,0.19638,34.38,1522,43757,Development,RES-00800
+2026-10-15,AWS,S3,Engineering,ap-south-1,1286.02,GB-month,0.02685,16.58,4803,136638,Development,RES-00801
+2026-10-16,AWS,S3,Engineering,eu-west-1,6294.76,GB-month,0.02367,149.01,3394,161837,Production,RES-00802
+2026-10-16,Azure,Functions,Marketing,central-india,12.79,million_requests,0.20456,1.26,1729,98669,Development,RES-00803
+2026-10-16,GCP,Cloud SQL,Marketing,us-east-1,316.83,hours,0.18795,28.58,3057,74666,Development,RES-00804
+2026-10-16,AWS,Lambda,Finance,eu-west-1,2.63,million_requests,0.20477,0.54,5035,141247,Production,RES-00805
+2026-10-16,GCP,Cloud Storage,Engineering,eu-west-1,7714.89,GB-month,0.02365,182.43,726,60904,Production,RES-00806
+2026-10-16,AWS,RDS,Operations,central-india,607.15,hours,0.172,104.43,4452,22631,Production,RES-00807
+2026-10-16,GCP,Cloud Functions,Finance,eu-west-1,29.41,million_requests,0.18795,1.66,3490,115502,Testing,RES-00808
+2026-10-17,Azure,Functions,Operations,central-india,7.1,million_requests,0.21896,1.55,3787,49721,Production,RES-00809
+2026-10-17,AWS,CloudFront,Engineering,ap-south-1,389.37,GB,0.09444,36.77,4135,179510,Production,RES-00810
+2026-10-17,GCP,Networking,Marketing,central-india,1528.68,GB,0.07613,34.91,2151,111732,Testing,RES-00811
+2026-10-17,Azure,Bandwidth,Operations,ap-south-1,3083.07,GB,0.07903,73.09,1401,22901,Testing,RES-00812
+2026-10-17,AWS,CloudFront,Sales,us-east-1,4489.87,GB,0.08983,193.59,3581,97120,Development,RES-00813
+2026-10-17,AWS,EC2,Operations,eu-west-1,103.55,hours,0.11753,3.65,5058,61111,Testing,RES-00814
+2026-10-17,GCP,Cloud Functions,Engineering,us-west-2,17.36,million_requests,0.19789,3.44,3442,14972,Production,RES-00815
+2026-10-17,AWS,EC2,Operations,us-west-2,380.79,hours,0.11849,13.54,4050,170660,Testing,RES-00816
+2026-10-18,Azure,Functions,Sales,us-west-2,30.68,million_requests,0.18863,2.78,5117,100539,Development,RES-00817
+2026-10-18,AWS,S3,Sales,us-east-1,6542.95,GB-month,0.02257,147.67,2422,179248,Production,RES-00818
+2026-10-18,GCP,Compute Engine,Operations,eu-west-1,552.04,hours,0.14412,79.56,5071,148863,Production,RES-00819
+2026-10-18,GCP,Networking,Sales,eu-west-1,705.63,GB,0.07278,24.65,4739,141682,Development,RES-00820
+2026-10-18,Azure,Functions,Operations,eu-west-1,13.99,million_requests,0.19752,2.76,4299,113681,Production,RES-00821
+2026-10-18,GCP,Cloud Functions,Marketing,eu-west-1,24.74,million_requests,0.23014,2.73,2353,22508,Development,RES-00822
+2026-10-18,GCP,Networking,Engineering,eu-west-1,3596.87,GB,0.08129,292.4,3417,145358,Production,RES-00823
+2026-10-19,AWS,S3,Engineering,us-west-2,7625.13,GB-month,0.02669,97.67,2545,31287,Development,RES-00824
+2026-10-19,AWS,EC2,Engineering,eu-west-1,416.25,hours,0.13031,54.24,3790,77568,Production,RES-00825
+2026-10-19,AWS,Lambda,Engineering,us-west-2,3.55,million_requests,0.24359,0.87,3640,160960,Production,RES-00826
+2026-10-19,Azure,Azure SQL,Engineering,us-west-2,253.27,hours,0.18495,46.84,2396,37272,Production,RES-00827
+2026-10-19,GCP,Cloud SQL,Operations,central-india,582.62,hours,0.19357,112.78,1687,154280,Production,RES-00828
+2026-10-19,AWS,CloudFront,Engineering,eu-west-1,2927.96,GB,0.08615,121.08,895,86952,Development,RES-00829
+2026-10-20,AWS,RDS,Engineering,ap-south-1,550.04,hours,0.20045,110.25,3308,67795,Production,RES-00830
+2026-10-20,GCP,Cloud SQL,Engineering,ap-south-1,487.75,hours,0.16239,79.21,3295,32064,Production,RES-00831
+2026-10-20,AWS,EC2,Finance,us-east-1,192.9,hours,0.12783,24.66,5122,59210,Production,RES-00832
+2026-10-20,AWS,S3,Sales,us-west-2,4483.25,GB-month,0.02227,29.96,2448,55775,Testing,RES-00833
+2026-10-20,AWS,Lambda,Engineering,central-india,20.68,million_requests,0.22321,1.38,3110,154354,Testing,RES-00834
+2026-10-20,AWS,Lambda,Engineering,ap-south-1,18.62,million_requests,0.1971,1.76,1626,151985,Development,RES-00835
+2026-10-20,AWS,Lambda,Sales,us-east-1,30.87,million_requests,0.22995,7.1,1314,116752,Production,RES-00836
+2026-10-20,AWS,Lambda,Operations,us-east-1,18.61,million_requests,0.20919,3.89,3517,56375,Production,RES-00837
+2026-10-21,GCP,Cloud SQL,Sales,ap-south-1,378.08,hours,0.15001,56.72,4609,35349,Production,RES-00838
+2026-10-21,AWS,Lambda,Marketing,eu-west-1,28.64,million_requests,0.24379,3.35,1461,53969,Development,RES-00839
+2026-10-21,GCP,Compute Engine,Engineering,central-india,251.22,hours,0.13308,33.43,2092,15476,Production,RES-00840
+2026-10-21,AWS,S3,Marketing,central-india,5389.47,GB-month,0.02296,59.4,4462,75029,Development,RES-00841
+2026-10-21,AWS,CloudFront,Engineering,us-east-1,1873.44,GB,0.08921,167.13,956,164615,Production,RES-00842
+2026-10-21,Azure,Blob Storage,Finance,central-india,5805.47,GB-month,0.02351,136.46,905,26271,Production,RES-00843
+2026-10-21,Azure,Virtual Machines,Engineering,central-india,398.44,hours,0.1345,53.59,764,174862,Production,RES-00844
+2026-10-21,AWS,Lambda,Sales,us-east-1,28.01,million_requests,0.21565,6.04,1989,77289,Production,RES-00845
+2026-10-22,Azure,Azure SQL,Operations,central-india,563.65,hours,0.17454,98.38,4458,38925,Production,RES-00846
+2026-10-22,Azure,Bandwidth,Marketing,eu-west-1,1715.89,GB,0.07901,65.07,3754,73520,Development,RES-00847
+2026-10-22,AWS,RDS,Operations,us-west-2,149.27,hours,0.20118,30.03,3772,173847,Production,RES-00848
+2026-10-22,GCP,Networking,Engineering,eu-west-1,4088.86,GB,0.08831,361.1,2308,149565,Production,RES-00849
+2026-10-22,Azure,Virtual Machines,Marketing,us-east-1,119.01,hours,0.14135,16.82,3476,122102,Production,RES-00850
+2026-10-22,GCP,Cloud Storage,Operations,ap-south-1,6358.83,GB-month,0.01942,59.27,1467,117185,Development,RES-00851
+2026-10-23,AWS,EC2,Engineering,eu-west-1,687.21,hours,0.13614,44.91,4404,98816,Development,RES-00852
+2026-10-23,AWS,CloudFront,Operations,us-east-1,800.84,GB,0.07738,29.75,4473,107429,Development,RES-00853
+2026-10-23,AWS,CloudFront,Engineering,us-east-1,152.14,GB,0.09677,14.72,2751,73760,Production,RES-00854
+2026-10-23,GCP,Networking,Engineering,ap-south-1,2293.93,GB,0.07052,161.76,1690,138115,Production,RES-00855
+2026-10-23,GCP,Cloud Functions,Marketing,eu-west-1,3.54,million_requests,0.19933,0.71,2447,85083,Production,RES-00856
+2026-10-23,AWS,RDS,Marketing,us-east-1,97.71,hours,0.16909,16.52,4520,169306,Production,RES-00857
+2026-10-23,Azure,Virtual Machines,Sales,us-east-1,338.01,hours,0.12882,43.54,4690,167294,Production,RES-00858
+2026-10-23,AWS,RDS,Operations,us-west-2,264.83,hours,0.17394,46.07,2890,68009,Production,RES-00859
+2026-10-24,AWS,RDS,Engineering,us-east-1,415.02,hours,0.19812,39.47,3642,72098,Development,RES-00860
+2026-10-24,AWS,EC2,Engineering,central-india,446.53,hours,0.1082,48.31,4940,28087,Production,RES-00861
+2026-10-24,GCP,Cloud SQL,Engineering,eu-west-1,546.71,hours,0.15253,83.39,929,31568,Production,RES-00862
+2026-10-24,Azure,Virtual Machines,Operations,ap-south-1,121.65,hours,0.14277,17.37,802,119242,Production,RES-00863
+2026-10-24,AWS,RDS,Engineering,eu-west-1,614.5,hours,0.18842,55.58,4674,174412,Development,RES-00864
+2026-10-24,GCP,Compute Engine,Engineering,us-east-1,134.3,hours,0.12733,17.1,2857,55876,Production,RES-00865
+2026-10-24,GCP,Cloud SQL,Sales,eu-west-1,164.36,hours,0.18775,30.86,2787,12070,Production,RES-00866
+2026-10-24,AWS,RDS,Sales,us-west-2,122.44,hours,0.1829,22.39,2989,53156,Production,RES-00867
+2026-10-24,AWS,CloudFront,Engineering,eu-west-1,3223.89,GB,0.09083,292.81,2022,56260,Production,RES-00868
+2026-10-25,AWS,S3,Operations,ap-south-1,4060.81,GB-month,0.02323,94.33,1557,138559,Production,RES-00869
+2026-10-25,AWS,EC2,Marketing,us-west-2,574.91,hours,0.11578,66.56,3454,135214,Production,RES-00870
+2026-10-25,Azure,Bandwidth,Sales,us-west-2,1451.01,GB,0.07424,107.72,3944,47257,Production,RES-00871
+2026-10-25,Azure,Virtual Machines,Engineering,us-west-2,521.18,hours,0.14365,22.46,717,166717,Testing,RES-00872
+2026-10-25,Azure,Blob Storage,Operations,central-india,4195.82,GB-month,0.02231,93.6,3635,13501,Production,RES-00873
+2026-10-25,GCP,Cloud Functions,Finance,eu-west-1,15.01,million_requests,0.23889,3.59,2464,100449,Production,RES-00874
+2026-10-25,AWS,Lambda,Engineering,central-india,18.57,million_requests,0.24001,4.46,2638,115681,Production,RES-00875
+2026-10-26,AWS,EC2,Sales,ap-south-1,478.64,hours,0.12466,59.67,915,153084,Production,RES-00876
+2026-10-26,AWS,CloudFront,Finance,us-east-1,2107.19,GB,0.09222,194.32,3425,36984,Production,RES-00877
+2026-10-26,Azure,Bandwidth,Marketing,central-india,2816.03,GB,0.06963,196.07,1998,36723,Production,RES-00878
+2026-10-26,Azure,Blob Storage,Engineering,us-west-2,7629.85,GB-month,0.02043,155.9,2903,137997,Production,RES-00879
+2026-10-26,AWS,Lambda,Engineering,eu-west-1,18.76,million_requests,0.23339,4.38,2395,44842,Production,RES-00880
+2026-10-26,AWS,RDS,Engineering,eu-west-1,173.4,hours,0.19238,33.36,3637,31056,Production,RES-00881
+2026-10-26,Azure,Virtual Machines,Finance,us-west-2,661.08,hours,0.14103,93.23,5033,149507,Production,RES-00882
+2026-10-26,AWS,RDS,Engineering,us-west-2,507.97,hours,0.20861,105.96,2932,107073,Production,RES-00883
+2026-10-27,AWS,Lambda,Engineering,us-east-1,3.37,million_requests,0.24723,0.83,4262,118087,Production,RES-00884
+2026-10-27,Azure,Bandwidth,Engineering,us-east-1,2175.49,GB,0.07296,158.73,4449,61564,Production,RES-00885
+2026-10-27,GCP,Networking,Marketing,central-india,1264.38,GB,0.08881,112.28,1198,87507,Production,RES-00886
+2026-10-27,AWS,EC2,Sales,ap-south-1,127.76,hours,0.13059,8.01,2739,90943,Development,RES-00887
+2026-10-27,AWS,EC2,Finance,us-east-1,96.52,hours,0.1067,10.3,1695,78203,Production,RES-00888
+2026-10-27,AWS,Lambda,Marketing,us-east-1,26.99,million_requests,0.20895,5.64,4074,139159,Production,RES-00889
+2026-10-27,AWS,S3,Operations,us-east-1,8720.14,GB-month,0.02417,210.8,3223,74432,Production,RES-00890
+2026-10-27,Azure,Bandwidth,Operations,central-india,701.8,GB,0.08152,17.16,4785,65111,Testing,RES-00891
+2026-10-27,Azure,Bandwidth,Engineering,eu-west-1,2522.9,GB,0.07617,192.17,5043,113454,Production,RES-00892
+2026-10-28,Azure,Bandwidth,Sales,us-east-1,1779.51,GB,0.07983,68.19,4560,38338,Development,RES-00893
+2026-10-28,GCP,Compute Engine,Engineering,central-india,403.73,hours,0.13236,25.65,2275,130690,Development,RES-00894
+2026-10-28,Azure,Functions,Engineering,ap-south-1,30.31,million_requests,0.18171,5.51,3438,112392,Production,RES-00895
+2026-10-28,AWS,CloudFront,Marketing,central-india,1286.63,GB,0.08445,108.66,1061,172878,Production,RES-00896
+2026-10-28,Azure,Azure SQL,Sales,eu-west-1,353.55,hours,0.17417,61.58,2770,37354,Production,RES-00897
+2026-10-28,Azure,Azure SQL,Operations,central-india,369.14,hours,0.17169,30.42,4647,119171,Development,RES-00898
+2026-10-29,Azure,Bandwidth,Finance,ap-south-1,4600.38,GB,0.08088,178.6,3799,77903,Development,RES-00899
+2026-10-29,AWS,RDS,Finance,us-west-2,405.1,hours,0.19052,23.15,2176,107090,Testing,RES-00900
+2026-10-29,Azure,Blob Storage,Marketing,eu-west-1,3295.21,GB-month,0.02283,36.11,1280,51421,Development,RES-00901
+2026-10-29,Azure,Blob Storage,Sales,eu-west-1,8762.65,GB-month,0.02445,214.24,4665,153673,Production,RES-00902
+2026-10-29,AWS,S3,Engineering,ap-south-1,4219.11,GB-month,0.02659,112.17,4640,35114,Production,RES-00903
+2026-10-29,Azure,Bandwidth,Sales,ap-south-1,1414.81,GB,0.0685,46.52,1479,166543,Development,RES-00904
+2026-10-29,AWS,CloudFront,Engineering,eu-west-1,710.08,GB,0.08808,62.55,3517,23193,Production,RES-00905
+2026-10-29,GCP,Cloud Functions,Engineering,us-east-1,5.81,million_requests,0.19614,0.55,3205,29927,Development,RES-00906
+2026-10-29,Azure,Virtual Machines,Engineering,us-east-1,213.6,hours,0.14683,9.41,3959,33853,Testing,RES-00907
+2026-10-30,AWS,S3,Finance,ap-south-1,4855.14,GB-month,0.02302,33.53,1131,87562,Testing,RES-00908
+2026-10-30,AWS,EC2,Sales,central-india,417.81,hours,0.12649,52.85,2560,143520,Production,RES-00909
+2026-10-30,AWS,CloudFront,Engineering,us-east-1,2360.2,GB,0.07782,183.66,4869,81073,Production,RES-00910
+2026-10-30,AWS,S3,Operations,us-east-1,3557.97,GB-month,0.02529,90.0,4610,64785,Production,RES-00911
+2026-10-30,GCP,Cloud Storage,Finance,eu-west-1,7558.02,GB-month,0.02401,54.44,4535,49902,Testing,RES-00912
+2026-10-30,AWS,S3,Finance,ap-south-1,6869.58,GB-month,0.02392,78.87,946,59821,Development,RES-00913
+2026-10-31,AWS,RDS,Sales,central-india,543.23,hours,0.19242,104.53,4060,27373,Production,RES-00914
+2026-10-31,AWS,Lambda,Sales,us-west-2,19.55,million_requests,0.24252,4.74,3918,72140,Production,RES-00915
+2026-10-31,Azure,Blob Storage,Operations,ap-south-1,5504.15,GB-month,0.02617,144.05,4598,126510,Production,RES-00916
+2026-10-31,AWS,RDS,Engineering,central-india,237.96,hours,0.18437,43.87,4256,128723,Production,RES-00917
+2026-10-31,Azure,Functions,Operations,ap-south-1,31.12,million_requests,0.18924,1.77,4007,14321,Testing,RES-00918
+2026-10-31,AWS,Lambda,Operations,us-west-2,29.75,million_requests,0.20278,6.03,1874,66596,Production,RES-00919
+2026-10-31,AWS,CloudFront,Finance,us-west-2,2952.6,GB,0.09502,280.55,2824,23381,Production,RES-00920
+2026-10-31,Azure,Blob Storage,Operations,central-india,8490.84,GB-month,0.02052,174.22,4178,126340,Production,RES-00921
+2026-10-31,Azure,Azure SQL,Sales,us-east-1,561.35,hours,0.1654,92.85,1367,14265,Production,RES-00922
+2026-11-01,Azure,Bandwidth,Engineering,ap-south-1,4846.43,GB,0.07475,362.27,2306,19468,Production,RES-00923
+2026-11-01,AWS,EC2,Operations,us-west-2,96.89,hours,0.1216,11.78,1747,26045,Production,RES-00924
+2026-11-01,AWS,RDS,Sales,central-india,367.16,hours,0.17568,64.5,2792,32654,Production,RES-00925
+2026-11-01,Azure,Virtual Machines,Sales,eu-west-1,237.88,hours,0.1568,17.9,3926,99022,Development,RES-00926
+2026-11-01,AWS,EC2,Engineering,central-india,541.84,hours,0.11434,61.95,2024,157066,Production,RES-00927
+2026-11-01,AWS,EC2,Engineering,central-india,323.83,hours,0.13225,42.83,3848,36290,Production,RES-00928
+2026-11-01,GCP,Cloud Functions,Finance,us-west-2,4.31,million_requests,0.23636,1.02,3390,85613,Production,RES-00929
+2026-11-02,Azure,Functions,Marketing,ap-south-1,24.54,million_requests,0.20369,2.4,3474,162983,Development,RES-00930
+2026-11-02,Azure,Functions,Finance,us-west-2,26.56,million_requests,0.22638,6.01,3511,14343,Production,RES-00931
+2026-11-02,GCP,Networking,Marketing,ap-south-1,2421.14,GB,0.07575,183.41,4071,106883,Production,RES-00932
+2026-11-02,GCP,Compute Engine,Operations,us-west-2,523.5,hours,0.1291,67.58,3011,63635,Production,RES-00933
+2026-11-02,GCP,Networking,Engineering,ap-south-1,512.06,GB,0.0786,40.25,1799,104433,Production,RES-00934
+2026-11-02,AWS,EC2,Engineering,us-west-2,147.59,hours,0.13262,9.39,1419,30448,Development,RES-00935
+2026-11-02,AWS,S3,Engineering,eu-west-1,4634.54,GB-month,0.02273,105.32,3918,42545,Production,RES-00936
+2026-11-02,AWS,CloudFront,Finance,us-east-1,1371.51,GB,0.09267,127.09,4532,69043,Production,RES-00937
+2026-11-02,AWS,S3,Finance,ap-south-1,5812.14,GB-month,0.02579,44.97,756,74241,Testing,RES-00938
+2026-11-03,Azure,Functions,Engineering,ap-south-1,20.36,million_requests,0.21721,2.12,2732,56169,Development,RES-00939
+2026-11-03,AWS,CloudFront,Sales,ap-south-1,167.28,GB,0.09288,15.54,3373,46623,Production,RES-00940
+2026-11-03,AWS,Lambda,Engineering,ap-south-1,1.09,million_requests,0.24603,0.27,1476,64312,Production,RES-00941
+2026-11-03,Azure,Azure SQL,Sales,central-india,413.39,hours,0.17604,72.77,1299,112762,Production,RES-00942
+2026-11-03,GCP,Cloud SQL,Finance,ap-south-1,645.46,hours,0.1556,100.43,4414,154730,Production,RES-00943
+2026-11-03,AWS,Lambda,Sales,ap-south-1,6.89,million_requests,0.24192,1.67,749,73741,Production,RES-00944
+2026-11-04,Azure,Blob Storage,Finance,ap-south-1,3977.64,GB-month,0.02557,101.72,3773,120993,Production,RES-00945
+2026-11-04,Azure,Virtual Machines,Sales,us-east-1,607.67,hours,0.13131,79.79,4694,65567,Production,RES-00946
+2026-11-04,GCP,Cloud Storage,Operations,us-west-2,4114.5,GB-month,0.0197,81.04,3210,44364,Production,RES-00947
+2026-11-04,GCP,Networking,Finance,us-east-1,659.64,GB,0.08541,56.34,1957,108117,Production,RES-00948
+2026-11-04,AWS,RDS,Marketing,eu-west-1,373.43,hours,0.19161,71.55,5106,85441,Production,RES-00949
+2026-11-04,Azure,Virtual Machines,Marketing,eu-west-1,628.06,hours,0.13453,84.5,1408,25377,Production,RES-00950
+2026-11-05,Azure,Blob Storage,Sales,central-india,5664.41,GB-month,0.02293,62.34,4480,78119,Development,RES-00951
+2026-11-05,AWS,S3,Engineering,eu-west-1,3566.06,GB-month,0.02222,79.25,1826,58221,Production,RES-00952
+2026-11-05,GCP,Compute Engine,Sales,eu-west-1,626.61,hours,0.14131,88.54,2780,28511,Production,RES-00953
+2026-11-05,GCP,Compute Engine,Marketing,us-east-1,292.41,hours,0.13463,18.9,1305,72836,Development,RES-00954
+2026-11-05,AWS,Lambda,Engineering,us-east-1,21.46,million_requests,0.22368,4.8,4173,88517,Production,RES-00955
+2026-11-05,Azure,Virtual Machines,Engineering,us-east-1,662.39,hours,0.13916,44.24,4491,25689,Development,RES-00956
+2026-11-05,GCP,Cloud Storage,Finance,central-india,491.35,GB-month,0.02274,11.17,3373,164858,Production,RES-00957
+2026-11-05,Azure,Functions,Marketing,us-west-2,16.76,million_requests,0.21863,1.76,1905,77840,Development,RES-00958
+2026-11-06,Azure,Blob Storage,Finance,central-india,3528.03,GB-month,0.0226,79.74,5097,21272,Production,RES-00959
+2026-11-06,AWS,RDS,Sales,us-west-2,474.86,hours,0.17021,80.82,2412,108988,Production,RES-00960
+2026-11-06,Azure,Functions,Finance,ap-south-1,29.65,million_requests,0.19549,2.78,3936,144314,Development,RES-00961
+2026-11-06,Azure,Blob Storage,Marketing,us-east-1,6976.97,GB-month,0.02138,149.14,3543,31271,Production,RES-00962
+2026-11-06,AWS,RDS,Finance,us-west-2,322.94,hours,0.21092,68.11,3687,58116,Production,RES-00963
+2026-11-06,Azure,Functions,Operations,ap-south-1,6.04,million_requests,0.19086,0.55,2609,25185,Development,RES-00964
+2026-11-07,AWS,Lambda,Engineering,eu-west-1,6.82,million_requests,0.20066,1.37,812,174806,Production,RES-00965
+2026-11-07,Azure,Bandwidth,Finance,central-india,2893.14,GB,0.07689,222.45,4009,14515,Production,RES-00966
+2026-11-07,GCP,Cloud Functions,Sales,ap-south-1,21.72,million_requests,0.19886,4.32,4265,175591,Production,RES-00967
+2026-11-07,AWS,CloudFront,Engineering,us-east-1,4917.73,GB,0.0946,465.2,3968,129953,Production,RES-00968
+2026-11-07,GCP,Compute Engine,Engineering,ap-south-1,131.05,hours,0.12189,15.97,1046,82146,Production,RES-00969
+2026-11-07,AWS,S3,Operations,central-india,6412.14,GB-month,0.02465,158.06,2183,35437,Production,RES-00970
+2026-11-07,AWS,Lambda,Engineering,us-west-2,4.11,million_requests,0.20604,0.85,4440,164167,Production,RES-00971
+2026-11-08,AWS,EC2,Marketing,us-west-2,107.79,hours,0.12584,13.56,2295,124988,Production,RES-00972
+2026-11-08,Azure,Azure SQL,Marketing,us-west-2,224.92,hours,0.1818,40.89,2670,170254,Production,RES-00973
+2026-11-08,AWS,EC2,Sales,central-india,497.39,hours,0.11801,58.7,1189,27724,Production,RES-00974
+2026-11-08,GCP,Networking,Operations,central-india,3062.64,GB,0.08347,255.63,2615,58567,Production,RES-00975
+2026-11-08,AWS,Lambda,Engineering,ap-south-1,4.51,million_requests,0.24658,1.11,1645,110242,Production,RES-00976
+2026-11-08,Azure,Virtual Machines,Operations,eu-west-1,525.3,hours,0.13474,70.78,2320,24100,Production,RES-00977
+2026-11-08,GCP,Cloud SQL,Sales,central-india,317.01,hours,0.18262,17.37,4338,51737,Testing,RES-00978
+2026-11-09,Azure,Azure SQL,Sales,ap-south-1,303.57,hours,0.18898,27.54,1105,59088,Development,RES-00979
+2026-11-09,Azure,Functions,Sales,ap-south-1,17.9,million_requests,0.19336,3.46,1703,40398,Production,RES-00980
+2026-11-09,AWS,RDS,Engineering,central-india,234.55,hours,0.20292,14.28,5009,108415,Testing,RES-00981
+2026-11-09,Azure,Functions,Sales,ap-south-1,19.81,million_requests,0.17953,1.07,4634,57498,Testing,RES-00982
+2026-11-09,Azure,Bandwidth,Marketing,eu-west-1,1944.01,GB,0.08109,157.64,4528,133553,Production,RES-00983
+2026-11-09,Azure,Bandwidth,Operations,ap-south-1,4837.01,GB,0.06832,330.48,4679,118169,Production,RES-00984
+2026-11-09,Azure,Virtual Machines,Engineering,eu-west-1,313.44,hours,0.15629,48.99,2010,71941,Production,RES-00985
+2026-11-09,AWS,Lambda,Finance,eu-west-1,19.86,million_requests,0.22436,4.46,4534,41097,Production,RES-00986
+2026-11-10,Azure,Azure SQL,Sales,central-india,688.78,hours,0.18466,127.19,2327,150152,Production,RES-00987
+2026-11-10,GCP,Compute Engine,Engineering,ap-south-1,700.04,hours,0.14704,49.41,4237,107998,Development,RES-00988
+2026-11-10,GCP,Cloud Storage,Engineering,central-india,585.44,GB-month,0.01939,11.35,3531,107822,Production,RES-00989
+2026-11-10,AWS,EC2,Engineering,ap-south-1,590.01,hours,0.13176,77.74,4781,157702,Production,RES-00990
+2026-11-10,AWS,Lambda,Operations,eu-west-1,31.57,million_requests,0.22784,3.45,4039,43817,Development,RES-00991
+2026-11-10,GCP,Cloud SQL,Finance,central-india,80.83,hours,0.17295,13.98,4352,102380,Production,RES-00992
+2026-11-10,GCP,Compute Engine,Engineering,us-west-2,699.23,hours,0.1273,89.01,3931,100389,Production,RES-00993
+2026-11-10,AWS,EC2,Marketing,eu-west-1,295.85,hours,0.12066,10.71,5140,111951,Testing,RES-00994
+2026-11-11,Azure,Blob Storage,Engineering,eu-west-1,8107.27,GB-month,0.02025,164.14,3411,50460,Production,RES-00995
+2026-11-11,AWS,RDS,Engineering,us-east-1,145.72,hours,0.20368,29.68,1876,161019,Production,RES-00996
+2026-11-11,GCP,Compute Engine,Engineering,ap-south-1,228.5,hours,0.14691,33.57,5118,173673,Production,RES-00997
+2026-11-11,AWS,S3,Marketing,us-west-2,8819.0,GB-month,0.02344,206.7,3097,74015,Production,RES-00998
+2026-11-11,AWS,EC2,Finance,us-east-1,169.83,hours,0.12382,10.09,2080,80315,Development,RES-00999
+2026-11-11,AWS,CloudFront,Engineering,us-east-1,1915.0,GB,0.09271,177.53,4671,132907,Production,RES-01000
+2026-11-12,AWS,CloudFront,Sales,us-east-1,1552.73,GB,0.08651,134.33,3694,53911,Production,RES-01001
+2026-11-12,Azure,Functions,Engineering,eu-west-1,33.46,million_requests,0.21807,7.3,5170,54599,Production,RES-01002
+2026-11-12,GCP,Networking,Engineering,central-india,3741.14,GB,0.07605,136.56,3546,31581,Development,RES-01003
+2026-11-12,AWS,EC2,Finance,ap-south-1,572.18,hours,0.1267,34.8,3282,17933,Development,RES-01004
+2026-11-12,Azure,Blob Storage,Engineering,us-east-1,3121.21,GB-month,0.02177,67.95,1757,151234,Production,RES-01005
+2026-11-12,AWS,RDS,Engineering,us-west-2,443.64,hours,0.18387,81.57,901,85901,Production,RES-01006
+2026-11-12,GCP,Compute Engine,Marketing,ap-south-1,596.18,hours,0.1447,86.27,3756,110481,Production,RES-01007
+2026-11-12,Azure,Blob Storage,Engineering,us-west-2,160.36,GB-month,0.02595,4.16,3633,108850,Production,RES-01008
+2026-11-13,AWS,CloudFront,Engineering,central-india,4263.73,GB,0.08153,347.63,5086,87690,Production,RES-01009
+2026-11-13,Azure,Bandwidth,Finance,us-east-1,3400.03,GB,0.06865,233.42,2897,51098,Production,RES-01010
+2026-11-13,Azure,Bandwidth,Finance,us-east-1,3839.07,GB,0.06785,125.03,4265,155135,Development,RES-01011
+2026-11-13,Azure,Virtual Machines,Sales,us-west-2,464.57,hours,0.14353,32.01,1063,135430,Development,RES-01012
+2026-11-13,GCP,Networking,Sales,eu-west-1,4286.25,GB,0.09025,185.69,2729,44437,Development,RES-01013
+2026-11-13,AWS,CloudFront,Finance,eu-west-1,4000.31,GB,0.09539,381.59,972,82125,Production,RES-01014
+2026-11-13,Azure,Functions,Marketing,us-east-1,17.73,million_requests,0.20436,3.62,1436,135554,Production,RES-01015
+2026-11-13,Azure,Bandwidth,Engineering,us-west-2,4866.65,GB,0.08399,408.73,3340,66615,Production,RES-01016
+2026-11-13,AWS,CloudFront,Sales,eu-west-1,383.1,GB,0.0837,32.07,5178,55778,Production,RES-01017
+2026-11-14,AWS,S3,Marketing,us-west-2,5029.38,GB-month,0.0252,126.75,3069,77416,Production,RES-01018
+2026-11-14,GCP,Cloud Functions,Engineering,eu-west-1,24.3,million_requests,0.20524,2.39,4677,70499,Development,RES-01019
+2026-11-14,AWS,S3,Operations,central-india,4939.54,GB-month,0.02226,109.97,3429,162675,Production,RES-01020
+2026-11-14,Azure,Virtual Machines,Marketing,central-india,464.92,hours,0.15288,71.07,4241,157959,Production,RES-01021
+2026-11-14,Azure,Virtual Machines,Sales,central-india,216.87,hours,0.13041,28.28,1938,38572,Production,RES-01022
+2026-11-14,AWS,RDS,Marketing,ap-south-1,284.35,hours,0.17668,50.24,1172,143450,Production,RES-01023
+2026-11-14,AWS,CloudFront,Engineering,ap-south-1,3048.95,GB,0.09208,280.75,1585,172418,Production,RES-01024
+2026-11-14,Azure,Blob Storage,Finance,us-west-2,2680.04,GB-month,0.02445,65.52,4509,124518,Production,RES-01025
+2026-11-15,Azure,Functions,Operations,central-india,27.58,million_requests,0.20725,5.72,3471,101848,Production,RES-01026
+2026-11-15,Azure,Blob Storage,Marketing,central-india,534.85,GB-month,0.02292,12.26,2473,164550,Production,RES-01027
+2026-11-15,Azure,Blob Storage,Operations,us-east-1,4965.49,GB-month,0.02037,48.56,4106,106488,Development,RES-01028
+2026-11-15,AWS,CloudFront,Marketing,us-west-2,1821.09,GB,0.09381,51.25,3362,166284,Testing,RES-01029
+2026-11-15,AWS,CloudFront,Sales,us-west-2,1992.46,GB,0.08931,85.42,3105,114842,Development,RES-01030
+2026-11-15,Azure,Virtual Machines,Engineering,ap-south-1,164.95,hours,0.15714,25.92,1497,165475,Production,RES-01031
+2026-11-15,GCP,Networking,Marketing,us-east-1,1873.5,GB,0.07596,142.3,1284,151260,Production,RES-01032
+2026-11-15,AWS,RDS,Operations,ap-south-1,130.71,hours,0.21205,13.3,2495,120037,Development,RES-01033
+2026-11-15,Azure,Functions,Operations,ap-south-1,18.69,million_requests,0.19953,3.73,835,24195,Production,RES-01034
+2026-11-16,AWS,Lambda,Finance,us-west-2,14.21,million_requests,0.22895,3.25,2440,66005,Production,RES-01035
+2026-11-16,AWS,S3,Operations,us-east-1,3010.48,GB-month,0.02231,67.16,5068,134202,Production,RES-01036
+2026-11-16,AWS,EC2,Operations,central-india,699.55,hours,0.11898,83.23,3988,35722,Production,RES-01037
+2026-11-16,AWS,S3,Engineering,us-east-1,5955.92,GB-month,0.02453,146.09,4685,168395,Production,RES-01038
+2026-11-16,Azure,Bandwidth,Finance,us-east-1,2756.74,GB,0.07156,59.18,1294,118121,Testing,RES-01039
+2026-11-16,AWS,CloudFront,Engineering,ap-south-1,2409.83,GB,0.08064,194.33,3115,65657,Production,RES-01040
+2026-11-16,AWS,EC2,Engineering,eu-west-1,392.93,hours,0.11759,46.21,4988,150799,Production,RES-01041
+2026-11-16,AWS,Lambda,Engineering,us-west-2,27.0,million_requests,0.24491,6.61,3651,72436,Production,RES-01042
+2026-11-16,AWS,CloudFront,Engineering,central-india,4573.46,GB,0.09525,209.1,1462,95477,Development,RES-01043
+2026-11-17,GCP,Networking,Operations,eu-west-1,772.17,GB,0.07205,55.63,5015,172812,Production,RES-01044
+2026-11-17,AWS,RDS,Engineering,us-west-2,684.8,hours,0.1703,116.62,3069,32002,Production,RES-01045
+2026-11-17,GCP,Cloud SQL,Engineering,eu-west-1,223.51,hours,0.16113,36.01,1600,14387,Production,RES-01046
+2026-11-17,AWS,S3,Operations,ap-south-1,3570.23,GB-month,0.02408,41.26,3416,179976,Development,RES-01047
+2026-11-17,GCP,Networking,Engineering,eu-west-1,2601.05,GB,0.08168,212.44,4340,14298,Production,RES-01048
+2026-11-17,GCP,Cloud Functions,Marketing,eu-west-1,26.82,million_requests,0.22505,6.04,3971,27986,Production,RES-01049
+2026-11-17,Azure,Functions,Operations,ap-south-1,30.74,million_requests,0.2,6.15,1641,28215,Production,RES-01050
+2026-11-18,AWS,EC2,Engineering,ap-south-1,199.5,hours,0.13657,13.08,2933,102759,Development,RES-01051
+2026-11-18,Azure,Virtual Machines,Operations,central-india,537.92,hours,0.12809,68.9,4446,159799,Production,RES-01052
+2026-11-18,AWS,EC2,Engineering,eu-west-1,666.46,hours,0.13306,88.68,2309,135272,Production,RES-01053
+2026-11-18,Azure,Bandwidth,Engineering,ap-south-1,3229.18,GB,0.0732,236.39,917,112153,Production,RES-01054
+2026-11-18,Azure,Azure SQL,Engineering,ap-south-1,466.03,hours,0.20313,94.67,2113,59646,Production,RES-01055
+2026-11-18,Azure,Azure SQL,Sales,central-india,388.55,hours,0.18519,71.96,1210,136417,Production,RES-01056
+2026-11-19,GCP,Cloud SQL,Engineering,central-india,195.32,hours,0.18413,35.97,1937,112477,Production,RES-01057
+2026-11-19,AWS,CloudFront,Engineering,central-india,1967.17,GB,0.08632,169.81,880,92663,Production,RES-01058
+2026-11-19,AWS,S3,Operations,eu-west-1,8255.84,GB-month,0.02558,211.15,1459,141161,Production,RES-01059
+2026-11-19,AWS,EC2,Engineering,ap-south-1,182.87,hours,0.10628,19.43,1541,171106,Production,RES-01060
+2026-11-19,GCP,Cloud Storage,Engineering,ap-south-1,6719.61,GB-month,0.02126,68.57,3951,96382,Development,RES-01061
+2026-11-19,Azure,Azure SQL,Marketing,us-east-1,200.46,hours,0.17917,17.24,5127,101465,Development,RES-01062
+2026-11-20,GCP,Cloud Functions,Operations,ap-south-1,21.19,million_requests,0.21457,4.55,3496,63818,Production,RES-01063
+2026-11-20,Azure,Virtual Machines,Sales,ap-south-1,510.36,hours,0.1364,33.41,3006,116495,Development,RES-01064
+2026-11-20,AWS,EC2,Engineering,us-east-1,201.17,hours,0.11278,22.69,2779,108068,Production,RES-01065
+2026-11-20,GCP,Cloud Functions,Finance,central-india,3.23,million_requests,0.20616,0.67,1475,128670,Production,RES-01066
+2026-11-20,AWS,EC2,Operations,ap-south-1,162.73,hours,0.11396,8.9,2983,89548,Development,RES-01067
+2026-11-20,AWS,CloudFront,Marketing,us-west-2,1561.46,GB,0.08656,135.15,5092,57540,Production,RES-01068
+2026-11-20,AWS,EC2,Engineering,us-west-2,270.93,hours,0.1125,30.48,4678,118764,Production,RES-01069
+2026-11-20,GCP,Cloud Functions,Engineering,eu-west-1,31.29,million_requests,0.23471,3.53,2147,24354,Development,RES-01070
+2026-11-21,AWS,EC2,Engineering,eu-west-1,103.45,hours,0.12538,6.23,1297,164238,Development,RES-01071
+2026-11-21,GCP,Compute Engine,Operations,ap-south-1,309.94,hours,0.11469,35.55,4864,176838,Production,RES-01072
+2026-11-21,GCP,Cloud Functions,Engineering,us-east-1,9.2,million_requests,0.23104,2.12,3268,38961,Production,RES-01073
+2026-11-21,GCP,Cloud SQL,Engineering,eu-west-1,718.52,hours,0.17691,127.12,2153,85816,Production,RES-01074
+2026-11-21,AWS,Lambda,Operations,central-india,21.64,million_requests,0.24439,2.54,3689,62278,Development,RES-01075
+2026-11-21,Azure,Azure SQL,Marketing,eu-west-1,710.1,hours,0.18239,38.85,2579,108409,Testing,RES-01076
+2026-11-21,GCP,Compute Engine,Sales,central-india,286.49,hours,0.1447,41.46,2623,141083,Production,RES-01077
+2026-11-22,Azure,Functions,Finance,us-west-2,10.42,million_requests,0.21161,1.06,2514,42633,Development,RES-01078
+2026-11-22,GCP,Cloud Functions,Engineering,us-west-2,5.0,million_requests,0.20759,1.04,4038,69455,Production,RES-01079
+2026-11-22,GCP,Compute Engine,Operations,central-india,405.68,hours,0.13813,26.9,920,169710,Development,RES-01080
+2026-11-22,Azure,Bandwidth,Engineering,ap-south-1,4748.7,GB,0.07717,366.44,711,93878,Production,RES-01081
+2026-11-22,AWS,S3,Operations,us-east-1,6278.71,GB-month,0.02365,71.28,2172,90832,Development,RES-01082
+2026-11-22,AWS,EC2,Engineering,central-india,222.37,hours,0.12208,13.03,3851,176095,Development,RES-01083
+2026-11-23,AWS,S3,Sales,ap-south-1,1367.25,GB-month,0.02558,16.79,4202,83015,Development,RES-01084
+2026-11-23,GCP,Networking,Operations,ap-south-1,2281.82,GB,0.08645,197.26,2821,73800,Production,RES-01085
+2026-11-23,Azure,Functions,Operations,eu-west-1,32.75,million_requests,0.19688,6.45,2268,90622,Production,RES-01086
+2026-11-23,Azure,Blob Storage,Operations,us-west-2,8758.86,GB-month,0.0262,68.85,3669,124526,Testing,RES-01087
+2026-11-23,Azure,Azure SQL,Engineering,central-india,398.26,hours,0.18991,36.3,3686,74839,Development,RES-01088
+2026-11-23,AWS,EC2,Finance,us-east-1,223.87,hours,0.11332,25.37,2048,110135,Production,RES-01089
+2026-11-24,GCP,Cloud Storage,Engineering,us-west-2,4801.34,GB-month,0.02252,108.13,3299,167310,Production,RES-01090
+2026-11-24,AWS,Lambda,Marketing,us-east-1,13.18,million_requests,0.2317,3.05,1514,13304,Production,RES-01091
+2026-11-24,GCP,Cloud SQL,Finance,us-west-2,108.98,hours,0.17346,18.9,1760,49540,Production,RES-01092
+2026-11-24,GCP,Networking,Finance,eu-west-1,331.07,GB,0.0787,12.51,1582,145972,Development,RES-01093
+2026-11-24,AWS,CloudFront,Engineering,us-west-2,802.58,GB,0.08927,71.65,1896,155297,Production,RES-01094
+2026-11-24,AWS,RDS,Engineering,us-east-1,552.63,hours,0.18895,104.42,4404,54711,Production,RES-01095
+2026-11-24,AWS,EC2,Marketing,ap-south-1,662.94,hours,0.13015,41.41,2760,129052,Development,RES-01096
+2026-11-25,Azure,Bandwidth,Engineering,ap-south-1,4291.4,GB,0.07121,146.68,1577,163673,Development,RES-01097
+2026-11-25,GCP,Networking,Operations,eu-west-1,188.53,GB,0.07764,14.64,2744,106993,Production,RES-01098
+2026-11-25,AWS,Lambda,Engineering,central-india,22.29,million_requests,0.19382,4.32,4467,134229,Production,RES-01099
+2026-11-25,AWS,S3,Sales,central-india,924.39,GB-month,0.02257,20.87,3748,172040,Production,RES-01100
+2026-11-25,Azure,Bandwidth,Engineering,eu-west-1,1047.7,GB,0.07978,40.12,1048,140238,Development,RES-01101
+2026-11-25,AWS,RDS,Engineering,eu-west-1,697.69,hours,0.20144,140.54,4827,154231,Production,RES-01102
+2026-11-25,Azure,Bandwidth,Sales,us-west-2,925.4,GB,0.07404,68.52,4572,118653,Production,RES-01103
+2026-11-25,Azure,Virtual Machines,Operations,us-west-2,253.53,hours,0.1303,33.04,3586,147100,Production,RES-01104
+2026-11-26,Azure,Blob Storage,Engineering,ap-south-1,3120.88,GB-month,0.02589,38.79,3787,175268,Development,RES-01105
+2026-11-26,AWS,EC2,Marketing,ap-south-1,434.61,hours,0.11553,50.21,3856,13686,Production,RES-01106
+2026-11-26,Azure,Azure SQL,Operations,ap-south-1,449.95,hours,0.17326,77.96,2750,84634,Production,RES-01107
+2026-11-26,GCP,Cloud Storage,Engineering,central-india,7258.73,GB-month,0.02042,148.24,4256,38636,Production,RES-01108
+2026-11-26,Azure,Bandwidth,Engineering,eu-west-1,1720.85,GB,0.07108,122.33,3819,54958,Production,RES-01109
+2026-11-26,Azure,Functions,Engineering,central-india,2.63,million_requests,0.20719,0.55,4643,125530,Production,RES-01110
+2026-11-26,AWS,EC2,Marketing,central-india,530.04,hours,0.12267,65.02,1988,126759,Production,RES-01111
+2026-11-26,Azure,Bandwidth,Finance,us-east-1,1024.51,GB,0.07072,34.78,1875,136482,Development,RES-01112
+2026-11-26,Azure,Bandwidth,Marketing,central-india,2524.79,GB,0.08055,203.38,875,137868,Production,RES-01113
+2026-11-27,AWS,CloudFront,Marketing,us-east-1,215.47,GB,0.07576,7.84,5195,55900,Development,RES-01114
+2026-11-27,AWS,RDS,Engineering,eu-west-1,577.42,hours,0.21514,124.23,3097,171332,Production,RES-01115
+2026-11-27,AWS,RDS,Engineering,us-east-1,118.27,hours,0.18497,10.5,4264,62069,Development,RES-01116
+2026-11-27,AWS,S3,Marketing,ap-south-1,8205.89,GB-month,0.02267,186.03,3837,37147,Production,RES-01117
+2026-11-27,AWS,Lambda,Marketing,ap-south-1,33.55,million_requests,0.21105,7.08,2311,72307,Production,RES-01118
+2026-11-27,Azure,Functions,Sales,central-india,6.73,million_requests,0.20818,0.42,4990,151251,Testing,RES-01119
+2026-11-27,Azure,Virtual Machines,Operations,us-west-2,342.99,hours,0.15499,53.16,4842,163280,Production,RES-01120
+2026-11-28,GCP,Networking,Engineering,central-india,3275.51,GB,0.0786,257.46,4883,155541,Production,RES-01121
+2026-11-28,Azure,Bandwidth,Operations,us-east-1,2229.87,GB,0.06609,147.38,1571,48353,Production,RES-01122
+2026-11-28,AWS,Lambda,Marketing,ap-south-1,21.88,million_requests,0.21108,4.62,1015,35332,Production,RES-01123
+2026-11-28,AWS,S3,Engineering,us-east-1,3328.09,GB-month,0.02647,88.1,3502,47263,Production,RES-01124
+2026-11-28,Azure,Azure SQL,Engineering,ap-south-1,263.66,hours,0.20072,52.92,4897,174786,Production,RES-01125
+2026-11-28,Azure,Functions,Operations,us-east-1,23.79,million_requests,0.19472,2.22,963,83509,Development,RES-01126
+2026-11-28,AWS,S3,Operations,ap-south-1,6250.85,GB-month,0.02662,166.37,1338,94055,Production,RES-01127
+2026-11-28,GCP,Compute Engine,Marketing,eu-west-1,107.41,hours,0.13593,14.6,4518,47011,Production,RES-01128
+2026-11-28,Azure,Virtual Machines,Engineering,us-west-2,616.88,hours,0.15808,46.81,4209,81878,Development,RES-01129
+2026-11-29,AWS,Lambda,Operations,us-west-2,34.05,million_requests,0.23755,2.43,4099,45934,Testing,RES-01130
+2026-11-29,GCP,Cloud Functions,Sales,central-india,19.73,million_requests,0.23635,2.24,1902,27781,Development,RES-01131
+2026-11-29,GCP,Cloud SQL,Engineering,us-east-1,386.65,hours,0.15987,61.81,3689,171948,Production,RES-01132
+2026-11-29,Azure,Virtual Machines,Engineering,central-india,576.42,hours,0.14877,85.75,2553,103642,Production,RES-01133
+2026-11-29,GCP,Cloud SQL,Marketing,central-india,540.62,hours,0.17952,29.12,1154,72718,Testing,RES-01134
+2026-11-29,AWS,RDS,Sales,us-west-2,291.85,hours,0.1981,27.75,3649,44808,Development,RES-01135
+2026-11-29,AWS,S3,Finance,central-india,4435.26,GB-month,0.02452,108.73,4735,134560,Production,RES-01136
+2026-11-29,GCP,Networking,Marketing,eu-west-1,2844.92,GB,0.07704,219.18,2753,12183,Production,RES-01137
+2026-11-29,GCP,Cloud Functions,Finance,eu-west-1,29.33,million_requests,0.1941,5.69,809,80984,Production,RES-01138
+2026-11-30,Azure,Bandwidth,Operations,ap-south-1,4891.09,GB,0.07672,180.11,1641,94946,Development,RES-01139
+2026-11-30,AWS,Lambda,Sales,central-india,32.77,million_requests,0.22727,3.57,4789,17717,Development,RES-01140
+2026-11-30,AWS,RDS,Sales,eu-west-1,229.15,hours,0.19408,44.47,4668,117679,Production,RES-01141
+2026-11-30,GCP,Cloud Functions,Engineering,us-east-1,4.57,million_requests,0.23833,1.09,1273,16798,Production,RES-01142
+2026-11-30,Azure,Azure SQL,Engineering,us-west-2,392.76,hours,0.15881,18.71,2721,147426,Testing,RES-01143
+2026-11-30,GCP,Cloud Storage,Operations,ap-south-1,784.48,GB-month,0.02266,17.78,1647,141969,Production,RES-01144
+2026-11-30,GCP,Compute Engine,Operations,us-west-2,145.31,hours,0.12586,18.29,1478,136234,Production,RES-01145
+2026-11-30,AWS,EC2,Operations,eu-west-1,129.57,hours,0.1221,7.59,900,70759,Development,RES-01146
+2026-12-01,GCP,Cloud Functions,Engineering,us-east-1,25.46,million_requests,0.22298,2.72,2946,16389,Development,RES-01147
+2026-12-01,AWS,CloudFront,Marketing,central-india,1514.79,GB,0.08055,122.02,4783,171021,Production,RES-01148
+2026-12-01,Azure,Bandwidth,Operations,us-east-1,1700.14,GB,0.07374,125.38,2209,133867,Production,RES-01149
+2026-12-01,AWS,CloudFront,Sales,eu-west-1,4724.0,GB,0.08267,390.54,2559,82454,Production,RES-01150
+2026-12-01,Azure,Blob Storage,Finance,ap-south-1,8135.17,GB-month,0.02503,203.59,1550,150475,Production,RES-01151
+2026-12-01,AWS,EC2,Marketing,eu-west-1,572.67,hours,0.11569,66.25,1438,59476,Production,RES-01152
+2026-12-01,AWS,S3,Engineering,us-west-2,5293.73,GB-month,0.02366,125.26,5120,46679,Production,RES-01153
+2026-12-02,AWS,CloudFront,Marketing,us-west-2,4433.97,GB,0.08859,392.8,3042,65183,Production,RES-01154
+2026-12-02,GCP,Networking,Engineering,ap-south-1,1988.0,GB,0.0819,162.82,1785,45033,Production,RES-01155
+2026-12-02,AWS,S3,Finance,eu-west-1,8787.44,GB-month,0.02332,98.34,3724,38885,Development,RES-01156
+2026-12-02,GCP,Cloud Storage,Sales,us-west-2,772.04,GB-month,0.02447,18.89,3365,127134,Production,RES-01157
+2026-12-02,Azure,Functions,Marketing,us-west-2,26.49,million_requests,0.2025,5.36,2463,49587,Production,RES-01158
+2026-12-02,AWS,EC2,Operations,central-india,479.34,hours,0.13061,62.61,2382,43810,Production,RES-01159
+2026-12-03,GCP,Compute Engine,Operations,us-east-1,412.26,hours,0.13552,16.76,4196,47752,Testing,RES-01160
+2026-12-03,AWS,CloudFront,Engineering,us-west-2,1332.78,GB,0.08791,35.15,4779,62442,Testing,RES-01161
+2026-12-03,AWS,Lambda,Engineering,us-west-2,33.64,million_requests,0.21812,7.34,1311,175518,Production,RES-01162
+2026-12-03,Azure,Bandwidth,Engineering,ap-south-1,4267.08,GB,0.07719,329.39,1257,81621,Production,RES-01163
+2026-12-03,GCP,Networking,Sales,us-west-2,4608.36,GB,0.07597,350.11,2558,35109,Production,RES-01164
+2026-12-03,Azure,Virtual Machines,Operations,us-east-1,227.75,hours,0.1308,29.79,3458,167211,Production,RES-01165
+2026-12-03,Azure,Bandwidth,Engineering,central-india,2624.24,GB,0.07903,62.22,4076,74643,Testing,RES-01166
+2026-12-03,AWS,EC2,Operations,central-india,684.08,hours,0.11083,75.82,2875,37986,Production,RES-01167
+2026-12-04,AWS,EC2,Engineering,eu-west-1,547.54,hours,0.1316,72.06,2475,23643,Production,RES-01168
+2026-12-04,AWS,Lambda,Sales,ap-south-1,19.95,million_requests,0.21458,2.05,1822,19431,Development,RES-01169
+2026-12-04,GCP,Compute Engine,Operations,central-india,677.83,hours,0.12098,24.6,3696,122994,Testing,RES-01170
+2026-12-04,AWS,Lambda,Finance,us-west-2,25.47,million_requests,0.20887,1.6,1406,123140,Testing,RES-01171
+2026-12-04,AWS,S3,Sales,ap-south-1,4305.25,GB-month,0.02586,111.32,4865,85487,Production,RES-01172
+2026-12-04,Azure,Blob Storage,Engineering,ap-south-1,8242.96,GB-month,0.02233,184.06,1454,135399,Production,RES-01173
+2026-12-04,Azure,Blob Storage,Operations,us-east-1,6224.53,GB-month,0.02272,141.43,2766,156986,Production,RES-01174
+2026-12-04,AWS,Lambda,Engineering,us-east-1,13.88,million_requests,0.20614,1.37,2250,108680,Development,RES-01175
+2026-12-04,GCP,Cloud SQL,Engineering,eu-west-1,317.27,hours,0.19249,61.07,3812,150767,Production,RES-01176
+2026-12-05,AWS,S3,Engineering,us-east-1,4970.54,GB-month,0.02797,139.04,1119,158216,Production,RES-01177
+2026-12-05,AWS,Lambda,Engineering,eu-west-1,2.41,million_requests,0.24729,0.59,2888,157644,Production,RES-01178
+2026-12-05,AWS,CloudFront,Marketing,ap-south-1,2404.48,GB,0.07904,91.22,1100,119493,Development,RES-01179
+2026-12-05,AWS,Lambda,Engineering,eu-west-1,29.02,million_requests,0.19986,2.78,1129,79245,Development,RES-01180
+2026-12-05,Azure,Azure SQL,Marketing,us-east-1,307.07,hours,0.19734,60.6,1646,97790,Production,RES-01181
+2026-12-05,Azure,Functions,Engineering,us-east-1,31.66,million_requests,0.2219,7.02,3983,147675,Production,RES-01182
+2026-12-05,AWS,RDS,Sales,eu-west-1,153.93,hours,0.21144,32.55,809,38994,Production,RES-01183
+2026-12-05,AWS,Lambda,Finance,central-india,19.47,million_requests,0.24974,4.86,4596,32097,Production,RES-01184
+2026-12-05,GCP,Cloud SQL,Engineering,us-west-2,431.2,hours,0.1587,68.43,4693,80085,Production,RES-01185
+2026-12-06,Azure,Functions,Sales,us-east-1,14.92,million_requests,0.20183,3.01,4463,33304,Production,RES-01186
+2026-12-06,AWS,RDS,Engineering,eu-west-1,702.95,hours,0.19599,137.77,1473,107007,Production,RES-01187
+2026-12-06,Azure,Azure SQL,Sales,us-east-1,528.9,hours,0.16125,85.28,2657,12593,Production,RES-01188
+2026-12-06,Azure,Azure SQL,Sales,central-india,402.42,hours,0.16633,32.13,5121,125845,Development,RES-01189
+2026-12-06,GCP,Cloud SQL,Operations,central-india,536.05,hours,0.1885,101.05,4413,126909,Production,RES-01190
+2026-12-06,Azure,Functions,Marketing,us-west-2,3.29,million_requests,0.21904,0.72,3566,122061,Production,RES-01191
+2026-12-06,GCP,Networking,Engineering,us-east-1,4222.04,GB,0.08404,354.82,1120,121797,Production,RES-01192
+2026-12-07,AWS,S3,Sales,eu-west-1,8680.4,GB-month,0.02585,224.39,1491,13326,Production,RES-01193
+2026-12-07,AWS,RDS,Marketing,central-india,581.77,hours,0.18797,52.49,2495,146166,Development,RES-01194
+2026-12-07,GCP,Compute Engine,Sales,us-east-1,285.76,hours,0.12835,36.68,4849,157104,Production,RES-01195
+2026-12-07,AWS,EC2,Sales,eu-west-1,587.04,hours,0.13499,79.24,3369,27277,Production,RES-01196
+2026-12-07,AWS,S3,Engineering,central-india,8574.51,GB-month,0.0278,238.39,3143,122161,Production,RES-01197
+2026-12-07,Azure,Virtual Machines,Marketing,central-india,619.96,hours,0.14698,91.12,3300,96617,Production,RES-01198
+2026-12-07,AWS,EC2,Marketing,eu-west-1,366.8,hours,0.13062,47.91,4343,81974,Production,RES-01199
+2026-12-07,AWS,EC2,Engineering,us-west-2,367.55,hours,0.11435,20.17,4332,148198,Development,RES-01200
+2026-12-07,AWS,CloudFront,Operations,us-east-1,3879.57,GB,0.09332,362.06,3012,170249,Production,RES-01201
+2026-12-08,GCP,Compute Engine,Sales,us-west-2,338.69,hours,0.1444,14.67,1631,162739,Testing,RES-01202
+2026-12-08,Azure,Functions,Engineering,us-east-1,0.41,million_requests,0.17695,0.07,4814,155774,Production,RES-01203
+2026-12-08,AWS,Lambda,Marketing,eu-west-1,20.01,million_requests,0.20734,4.15,3764,53262,Production,RES-01204
+2026-12-08,GCP,Networking,Engineering,us-west-2,4802.12,GB,0.0786,377.43,3079,13626,Production,RES-01205
+2026-12-08,GCP,Cloud SQL,Engineering,central-india,475.2,hours,0.16576,78.77,3177,135689,Production,RES-01206
+2026-12-08,AWS,CloudFront,Engineering,us-east-1,3489.56,GB,0.09135,153.01,4452,134559,Development,RES-01207
+2026-12-08,Azure,Blob Storage,Engineering,central-india,6679.19,GB-month,0.02162,43.32,1586,148547,Testing,RES-01208
+2026-12-08,GCP,Compute Engine,Engineering,us-east-1,84.78,hours,0.12502,10.6,1856,175105,Production,RES-01209
+2026-12-08,AWS,CloudFront,Marketing,central-india,3730.78,GB,0.08942,333.61,4056,68391,Production,RES-01210
+2026-12-09,Azure,Blob Storage,Sales,ap-south-1,1395.82,GB-month,0.02429,16.28,4630,135819,Development,RES-01211
+2026-12-09,AWS,CloudFront,Engineering,central-india,4342.13,GB,0.08026,348.5,3184,81804,Production,RES-01212
+2026-12-09,AWS,Lambda,Finance,central-india,27.83,million_requests,0.22952,3.07,3942,170540,Development,RES-01213
+2026-12-09,GCP,Cloud SQL,Operations,eu-west-1,94.45,hours,0.16109,15.22,1962,116450,Production,RES-01214
+2026-12-09,AWS,RDS,Engineering,eu-west-1,81.2,hours,0.20911,16.98,3331,72803,Production,RES-01215
+2026-12-09,AWS,S3,Finance,eu-west-1,4768.61,GB-month,0.02228,106.26,2432,158414,Production,RES-01216
+2026-12-09,Azure,Blob Storage,Sales,us-east-1,5880.0,GB-month,0.02279,134.02,975,80963,Production,RES-01217
+2026-12-09,Azure,Functions,Engineering,us-east-1,23.24,million_requests,0.19778,1.38,5048,49357,Testing,RES-01218
+2026-12-10,AWS,Lambda,Engineering,us-west-2,22.57,million_requests,0.19759,2.14,1395,116231,Development,RES-01219
+2026-12-10,Azure,Virtual Machines,Marketing,us-west-2,545.02,hours,0.15727,85.72,3786,42279,Production,RES-01220
+2026-12-10,AWS,Lambda,Sales,ap-south-1,10.72,million_requests,0.2454,2.63,2243,54921,Production,RES-01221
+2026-12-10,GCP,Cloud SQL,Marketing,us-west-2,487.75,hours,0.15437,75.29,3026,23973,Production,RES-01222
+2026-12-10,AWS,RDS,Finance,us-east-1,262.13,hours,0.21609,56.64,3116,48673,Production,RES-01223
+2026-12-10,AWS,EC2,Engineering,central-india,238.56,hours,0.11996,13.74,2407,14214,Development,RES-01224
+2026-12-11,AWS,Lambda,Operations,central-india,12.16,million_requests,0.2055,2.5,1378,43380,Production,RES-01225
+2026-12-11,Azure,Virtual Machines,Finance,eu-west-1,258.32,hours,0.15931,41.15,2244,167177,Production,RES-01226
+2026-12-11,AWS,RDS,Finance,ap-south-1,462.05,hours,0.21113,46.83,1081,23254,Development,RES-01227
+2026-12-11,AWS,Lambda,Engineering,central-india,25.57,million_requests,0.23807,6.09,1728,124941,Production,RES-01228
+2026-12-11,GCP,Cloud Functions,Engineering,ap-south-1,27.24,million_requests,0.23206,6.32,2721,53367,Production,RES-01229
+2026-12-11,AWS,RDS,Engineering,ap-south-1,608.14,hours,0.1922,116.88,3265,66874,Production,RES-01230
+2026-12-11,AWS,Lambda,Sales,us-east-1,5.41,million_requests,0.21411,1.16,3103,39771,Production,RES-01231
+2026-12-11,AWS,RDS,Marketing,us-west-2,299.95,hours,0.19081,57.23,1325,82564,Production,RES-01232
+2026-12-12,AWS,EC2,Engineering,us-east-1,164.0,hours,0.13015,10.25,2275,27173,Development,RES-01233
+2026-12-12,AWS,Lambda,Engineering,us-west-2,18.69,million_requests,0.19587,3.66,1577,89405,Production,RES-01234
+2026-12-12,Azure,Bandwidth,Sales,us-west-2,4630.55,GB,0.08531,395.03,4078,125464,Production,RES-01235
+2026-12-12,AWS,S3,Engineering,us-east-1,3467.65,GB-month,0.02512,87.12,1705,173269,Production,RES-01236
+2026-12-12,AWS,Lambda,Marketing,ap-south-1,22.46,million_requests,0.19409,2.09,2208,134279,Development,RES-01237
+2026-12-12,AWS,Lambda,Sales,central-india,24.35,million_requests,0.2426,5.91,3253,12535,Production,RES-01238
+2026-12-12,Azure,Functions,Sales,eu-west-1,29.05,million_requests,0.18314,2.55,2562,159573,Development,RES-01239
+2026-12-12,AWS,S3,Engineering,us-east-1,5400.3,GB-month,0.02266,122.37,2466,148741,Production,RES-01240
+2026-12-13,Azure,Bandwidth,Finance,us-west-2,4923.33,GB,0.07702,182.01,3505,25283,Development,RES-01241
+2026-12-13,AWS,S3,Sales,central-india,6114.3,GB-month,0.02317,67.99,2978,87324,Development,RES-01242
+2026-12-13,GCP,Cloud Storage,Engineering,central-india,1498.21,GB-month,0.02484,37.22,1301,54370,Production,RES-01243
+2026-12-13,Azure,Virtual Machines,Marketing,us-west-2,290.19,hours,0.15301,44.4,4313,160742,Production,RES-01244
+2026-12-13,GCP,Compute Engine,Sales,us-west-2,459.28,hours,0.13054,59.95,3335,112843,Production,RES-01245
+2026-12-13,AWS,S3,Engineering,eu-west-1,1237.55,GB-month,0.02338,28.94,2472,143364,Production,RES-01246
+2026-12-13,Azure,Functions,Sales,us-east-1,30.84,million_requests,0.2188,2.02,2425,178692,Testing,RES-01247
+2026-12-14,GCP,Cloud SQL,Operations,us-west-2,587.18,hours,0.18389,51.83,2109,135053,Development,RES-01248
+2026-12-14,AWS,CloudFront,Finance,ap-south-1,4404.7,GB,0.09416,199.07,3580,20048,Development,RES-01249
+2026-12-14,GCP,Cloud Functions,Engineering,ap-south-1,19.54,million_requests,0.18972,3.71,4976,108113,Production,RES-01250
+2026-12-14,AWS,RDS,Engineering,eu-west-1,191.48,hours,0.20151,18.52,3616,15102,Development,RES-01251
+2026-12-14,AWS,EC2,Engineering,central-india,462.01,hours,0.13085,29.02,3395,49341,Development,RES-01252
+2026-12-14,GCP,Cloud SQL,Operations,us-west-2,166.65,hours,0.17601,29.33,2459,77524,Production,RES-01253
+2026-12-14,AWS,RDS,Operations,us-east-1,212.41,hours,0.17777,37.76,5005,144834,Production,RES-01254
+2026-12-15,GCP,Cloud SQL,Engineering,eu-west-1,137.81,hours,0.16755,23.09,2815,79791,Production,RES-01255
+2026-12-15,Azure,Functions,Operations,eu-west-1,27.14,million_requests,0.17718,4.81,4351,63120,Production,RES-01256
+2026-12-15,GCP,Compute Engine,Engineering,ap-south-1,542.02,hours,0.14608,79.18,4307,118565,Production,RES-01257
+2026-12-15,AWS,EC2,Engineering,eu-west-1,463.05,hours,0.12984,60.12,3096,18058,Production,RES-01258
+2026-12-15,GCP,Compute Engine,Sales,ap-south-1,331.9,hours,0.11845,39.31,3253,52133,Production,RES-01259
+2026-12-15,AWS,CloudFront,Engineering,us-west-2,4512.28,GB,0.09212,415.69,3836,69872,Production,RES-01260
+2026-12-15,GCP,Cloud Functions,Finance,us-west-2,15.61,million_requests,0.19761,1.48,4526,73913,Development,RES-01261
+2026-12-16,Azure,Azure SQL,Finance,ap-south-1,422.62,hours,0.16867,71.28,2640,45053,Production,RES-01262
+2026-12-16,Azure,Bandwidth,Finance,ap-south-1,1755.22,GB,0.07459,130.91,4062,115887,Production,RES-01263
+2026-12-16,Azure,Azure SQL,Operations,central-india,470.73,hours,0.17156,80.76,2409,14506,Production,RES-01264
+2026-12-16,GCP,Compute Engine,Sales,eu-west-1,91.4,hours,0.12918,11.81,5013,62621,Production,RES-01265
+2026-12-16,AWS,CloudFront,Engineering,us-west-2,3940.34,GB,0.09017,170.54,1010,170580,Development,RES-01266
+2026-12-16,Azure,Virtual Machines,Finance,eu-west-1,400.73,hours,0.1352,54.18,1410,41639,Production,RES-01267
+2026-12-16,Azure,Bandwidth,Engineering,us-west-2,62.07,GB,0.07806,4.85,3729,81291,Production,RES-01268
+2026-12-17,AWS,S3,Marketing,ap-south-1,1589.95,GB-month,0.02529,40.2,2576,65653,Production,RES-01269
+2026-12-17,GCP,Cloud Functions,Operations,eu-west-1,28.99,million_requests,0.18789,5.45,1285,62083,Production,RES-01270
+2026-12-17,AWS,EC2,Operations,us-east-1,480.07,hours,0.12221,28.16,4552,107685,Development,RES-01271
+2026-12-17,Azure,Bandwidth,Marketing,central-india,1440.84,GB,0.08505,58.82,1018,17358,Development,RES-01272
+2026-12-17,AWS,EC2,Engineering,central-india,313.88,hours,0.11896,37.34,4402,168810,Production,RES-01273
+2026-12-17,GCP,Cloud Storage,Operations,eu-west-1,7875.56,GB-month,0.02077,163.56,868,94145,Production,RES-01274
+2026-12-18,AWS,EC2,Sales,central-india,525.44,hours,0.10661,56.02,1232,128253,Production,RES-01275
+2026-12-18,Azure,Azure SQL,Operations,us-east-1,620.51,hours,0.18885,35.15,2046,27177,Testing,RES-01276
+2026-12-18,Azure,Blob Storage,Sales,eu-west-1,8186.71,GB-month,0.02314,56.84,2064,150727,Testing,RES-01277
+2026-12-18,Azure,Functions,Sales,us-east-1,2.95,million_requests,0.1935,0.57,4421,99309,Production,RES-01278
+2026-12-18,AWS,CloudFront,Operations,us-west-2,4508.19,GB,0.08719,393.07,2780,159108,Production,RES-01279
+2026-12-18,AWS,S3,Engineering,us-west-2,5505.26,GB-month,0.024,132.12,1326,12685,Production,RES-01280
+2026-12-18,AWS,EC2,Finance,eu-west-1,137.09,hours,0.12373,16.96,5165,15524,Production,RES-01281
+2026-12-19,GCP,Cloud Storage,Operations,central-india,8954.81,GB-month,0.01955,175.07,2679,152253,Production,RES-01282
+2026-12-19,GCP,Cloud SQL,Finance,central-india,204.85,hours,0.17626,17.33,1915,72252,Development,RES-01283
+2026-12-19,Azure,Functions,Engineering,ap-south-1,11.39,million_requests,0.21053,2.4,1284,125714,Production,RES-01284
+2026-12-19,Azure,Azure SQL,Sales,us-east-1,99.52,hours,0.17411,8.32,4270,90407,Development,RES-01285
+2026-12-19,AWS,CloudFront,Engineering,us-east-1,510.73,GB,0.08069,41.21,3390,149755,Production,RES-01286
+2026-12-19,Azure,Functions,Sales,eu-west-1,4.78,million_requests,0.18758,0.9,1075,49383,Production,RES-01287
+2026-12-19,Azure,Bandwidth,Finance,eu-west-1,4852.07,GB,0.07213,349.96,5130,99392,Production,RES-01288
+2026-12-19,Azure,Blob Storage,Sales,ap-south-1,1893.52,GB-month,0.02293,20.84,2108,148277,Development,RES-01289
+2026-12-19,AWS,Lambda,Engineering,central-india,16.71,million_requests,0.21841,3.65,2520,154066,Production,RES-01290
+2026-12-20,Azure,Virtual Machines,Marketing,central-india,694.41,hours,0.15495,107.6,4530,177263,Production,RES-01291
+2026-12-20,GCP,Cloud Storage,Operations,ap-south-1,2608.05,GB-month,0.02308,60.18,1857,17910,Production,RES-01292
+2026-12-20,Azure,Virtual Machines,Finance,us-east-1,525.08,hours,0.14125,74.17,3342,148134,Production,RES-01293
+2026-12-20,AWS,Lambda,Engineering,ap-south-1,8.13,million_requests,0.23226,0.57,2659,103575,Testing,RES-01294
+2026-12-20,Azure,Virtual Machines,Engineering,us-west-2,152.22,hours,0.13578,20.67,2731,76276,Production,RES-01295
+2026-12-20,Azure,Blob Storage,Operations,ap-south-1,4207.86,GB-month,0.02088,26.36,2815,60699,Testing,RES-01296
