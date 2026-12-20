@@ -2,7 +2,7 @@
 # Project: FinOpsFlow
 # File: analysis.py
 # Purpose: Analyse cloud spending and unit economics
-# ============================================================
+# ===========================================================
 
 # Import pandas for data analysis.
 import pandas as pd
